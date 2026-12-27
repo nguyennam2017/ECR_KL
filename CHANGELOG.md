@@ -15,4 +15,7 @@ First public release, accompanying arXiv:2612.34328.
   the recorded source hashes, and continuous integration.
 - Documentation: implementation guide, code guide, reproduction guide, policies and baselines, query accounting.
 
+This release was prepared with the assistance of Claude (Anthropic); see the
+"AI assistance" section of the README.
+
 See `docs/provenance/README.md` for the differences from the archived experiment package.

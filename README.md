@@ -172,6 +172,15 @@ If you use this code or these records, please cite:
 
 GitHub also shows this citation under "Cite this repository" (from `CITATION.cff`).
 
+## AI assistance
+
+This release was prepared with the assistance of Claude, an AI model by Anthropic.
+Claude helped organize the repository, write the documentation, the test suite,
+and the continuous-integration workflow, and implement the Python reference
+package `ecrkl`, including its run-by-run checks against the C++ engines. The
+authors directed this work and take full responsibility for the code and its
+content. The paper's AI use statement describes how AI tools were used in the research.
+
 ## License and contact
 
 The code is released under the [MIT License](LICENSE). The saved run records may
