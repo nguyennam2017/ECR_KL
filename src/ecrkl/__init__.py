@@ -5,7 +5,7 @@ finitely many oracle queries in expectation. See the paper
 "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
 (Nam Nguyen and Tuan Dam, arXiv:2612.34328).
 
-This package was written with the assistance of Claude (Anthropic) and is
+This package was written with the assistance of Claude Code (Anthropic) and is
 checked run by run against the C++ engines used in the paper.
 
 Quick start

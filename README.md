@@ -174,8 +174,8 @@ GitHub also shows this citation under "Cite this repository" (from `CITATION.cff
 
 ## AI assistance
 
-This release was prepared with the assistance of Claude, an AI model by Anthropic.
-Claude helped organize the repository, write the documentation, the test suite,
+This release was prepared with the assistance of Claude Code, an AI coding tool by Anthropic.
+Claude Code helped organize the repository, write the documentation, the test suite,
 and the continuous-integration workflow, and implement the Python reference
 package `ecrkl`, including its run-by-run checks against the C++ engines. The
 authors directed this work and take full responsibility for the code and its
