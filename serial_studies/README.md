@@ -27,7 +27,8 @@ rules, including KL-OSM and MAUB, are identical in both.
 ## Saved run records
 
 The run-level records of these studies (69 MB compressed, about 0.8 GB extracted) are
-distributed as a separate archive, `ECR-KL_serial_studies_results.zip`. Extract
+distributed as a separate archive, `ECR-KL_serial_studies_results.zip`, attached to the
+[releases of this repository](https://github.com/nguyennam2017/ECR_KL/releases). Extract
 it inside this folder so that the records land in `serial_studies/results/`:
 
 ```sh

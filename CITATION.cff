@@ -3,6 +3,7 @@ message: "If you use this code or these experiment records, please cite the pape
 title: "ECR-KL: code and experiment records for Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
 type: software
 license: MIT
+repository-code: "https://github.com/nguyennam2017/ECR_KL"
 authors:
   - family-names: Nguyen
     given-names: Nam

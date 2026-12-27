@@ -40,7 +40,8 @@ the saved runs or rerun the experiments from scratch.
 | `docs/provenance/` | Checksums and the software environment of the original experiment runs. | |
 
 The run-level records of `serial_studies/` are large (about 0.8 GB) and are
-distributed separately as a 69 MB data archive. See [`serial_studies/README.md`](serial_studies/README.md).
+distributed separately as a 69 MB data archive on the
+[releases page](https://github.com/nguyennam2017/ECR_KL/releases). See [`serial_studies/README.md`](serial_studies/README.md).
 
 ## Installation
 
@@ -49,8 +50,8 @@ They use no GPU, network access, or external data. The original runs used
 Python 3.13.5 and GCC 14.2.0 on Linux (`docs/provenance/ENVIRONMENT.json`).
 
 ```sh
-git clone <repository-url> ecr-kl
-cd ecr-kl
+git clone https://github.com/nguyennam2017/ECR_KL.git
+cd ECR_KL
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
