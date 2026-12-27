@@ -26,6 +26,11 @@ There are three levels of reproduction. Each one checks more and takes longer.
 | Tables 22–25 (ordering gap, Full-Order, query scaling) | data archive | `make data serial-tables` | `summarize_adaptive_revision.py --study gap`, `summarize_experiments.py` |
 | Appendix H.5 (implementation checks) | `validation/results/` | `make checks` | `bash scripts/check_core_and_structure.sh` |
 
+`make tables` and `make checks` rewrite some tracked files (summaries, figures,
+and check reports). The only differences are timestamps, run times, PDF metadata,
+and floating-point residuals of order $10^{-9}$, so `git status` shows them as
+modified. Restore the committed versions with `git checkout .`.
+
 Generated tables are written next to the saved results, for example
 `analysis/results/main_results_table.tex` and
 `refresh_study/results/followup_summary_rows.tex`. The test suite (`make test`)

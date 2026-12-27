@@ -7,9 +7,9 @@ __pycache__/
 # Compiled engines (every script compiles its own)
 *.o
 *.out
-parallel/results/product_engine
-parallel/results/flag_greedy
-parallel/results/*_engine
+policy_comparison/results/product_engine
+policy_comparison/results/flag_greedy
+policy_comparison/results/*_engine
 refresh_study/results/refresh_engine
 repair_study/results*/repair_engine
 validation/results/**/engine*
@@ -38,3 +38,5 @@ ECR-KL_serial_studies_results.zip
 # Engines compiled by ecrkl.engine, and packaging
 build/
 *.egg-info/
+policy_comparison/results/validation/oracle_check
+analysis/results/generated/
