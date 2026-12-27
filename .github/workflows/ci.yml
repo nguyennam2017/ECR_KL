@@ -20,13 +20,18 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: python -m pip install -r requirements-dev.txt
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e . --no-deps
 
       - name: Check formatting
         run: black --check .
 
       - name: Test suite (paper numbers, frozen sources, rebuilds)
         run: make test
+
+      - name: Reference implementation examples
+        run: make example
 
       - name: Rebuild tables and figures from saved runs
         run: make tables

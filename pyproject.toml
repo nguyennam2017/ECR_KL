@@ -1,7 +1,7 @@
 [project]
-name = "ecr-kl-experiments"
+name = "ecrkl"
 version = "1.0.0"
-description = "Simulators, baselines, and experiment records for ECR-KL (Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits)."
+description = "Reference implementation, simulators, baselines, and experiment records for ECR-KL (Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits)."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.11"
@@ -10,14 +10,9 @@ authors = [
   { name = "Tuan Dam", email = "tuandq@soict.hust.edu.vn" },
 ]
 keywords = ["bandits", "combinatorial semi-bandits", "matroids", "independence oracle", "KL-UCB"]
-dependencies = [
-  "numpy>=1.26",
-  "scipy>=1.11",
-  "pandas>=2.0",
-  "matplotlib>=3.8",
-  "numba>=0.59",
-  "Pillow>=10",
-]
+# The reference package needs only NumPy. The experiment scripts need the
+# pinned versions in requirements.txt.
+dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "black>=24"]
@@ -26,9 +21,14 @@ dev = ["pytest>=8", "black>=24"]
 Paper = "https://arxiv.org/abs/2612.34328"
 Repository = "https://github.com/nguyennam2017/ECR_KL"
 
-# This repository is a collection of experiment scripts, not an installable library.
-[tool.setuptools]
-packages = []
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# The installable part is the reference implementation in src/ecrkl.
+# The experiment folders are scripts and are not installed.
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

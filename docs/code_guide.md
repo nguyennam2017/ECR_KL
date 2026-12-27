@@ -1,6 +1,10 @@
 # Code guide
 
-This page maps the algorithms of the paper to the C++ engines. All engines are
+This page maps the algorithms of the paper to the C++ engines. For a readable
+version of the core algorithm and the baselines, start with the Python reference
+package in [`src/ecrkl`](../src/ecrkl) and the specification in
+[`implementing.md`](implementing.md); the package takes the same decisions as
+the engines. All engines are
 header-only C++17 and compile with a single `g++` call. Sets of arms are 64-bit
 masks (`Mask`), so the engines support $d \le 32$.
 
@@ -71,10 +75,9 @@ so two policies receive the same $n$th sample of an arm even when they play it
 in different rounds. The instance generators and stream construction are in
 `policy_comparison/code/experiment_common.py`.
 
-## Python readable references
+## Other Python references
 
-Independent Python implementations of several routines are used as test
-oracles and are easier to read than the engines:
+The serial studies use their own Python reference implementations as test oracles:
 
 - `serial_studies/code/reference_learner.py`: the serial learner, used to check
   the optimized engine decision by decision.

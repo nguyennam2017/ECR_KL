@@ -5,14 +5,15 @@ WORKERS ?= 4
 DATA_URL ?= https://github.com/nguyennam2017/ECR_KL/releases/download/v1.0/ECR-KL_serial_studies_results.zip
 
 .DEFAULT_GOAL := help
-.PHONY: help install install-dev tables serial-tables checks smoke test ci \
+.PHONY: help install install-dev example compare tables serial-tables checks smoke test ci \
         replay-policy replay-refresh rerun-repair rerun-repair-large rerun-serial data clean
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "} {printf "  \033[36m%-20s\033[0m %s\n", $$1, $$2}'
 
-install: ## Install the pinned Python dependencies
+install: ## Install the pinned dependencies and the reference package (editable)
 	$(PYTHON) -m pip install -r requirements.txt
+	$(PYTHON) -m pip install -e . --no-deps
 
 install-dev: install ## Also install the test and formatting tools
 	$(PYTHON) -m pip install -r requirements-dev.txt
@@ -32,6 +33,14 @@ data: ## Download and unpack the serial-study run records (69 MB)
 	curl -L --fail -o ECR-KL_serial_studies_results.zip $(DATA_URL)
 	cd serial_studies && unzip -q -o ../ECR-KL_serial_studies_results.zip
 	cd serial_studies/results && sha256sum -c --quiet SHA256SUMS.txt && echo "Serial-study records verified."
+
+## ---- Reference implementation ----
+
+example: ## Run the quick-start example of the reference package
+	$(PYTHON) examples/quickstart.py
+
+compare: ## Compare ECR-KL with the baselines and check them against the C++ engines
+	$(PYTHON) examples/compare_with_engines.py
 
 ## ---- Checks ----
 
@@ -70,3 +79,4 @@ clean: ## Remove compiled engines, caches, and replay outputs
 	rm -rf validation/results/full_replay refresh_study/replay
 	rm -f serial_studies/code/simulator serial_studies/code/simulator_v148 serial_studies/code/simulator_v149
 	rm -f ECR-KL_serial_studies_results.zip
+	rm -rf build

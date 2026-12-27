@@ -34,3 +34,7 @@ serial_studies/.smoke/
 
 # Downloaded data archive (see `make data`)
 ECR-KL_serial_studies_results.zip
+
+# Engines compiled by ecrkl.engine, and packaging
+build/
+*.egg-info/

@@ -9,6 +9,11 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# The reference package lives in src/; make it importable without installation.
+import sys
+
+sys.path.insert(0, str(ROOT / "src"))
+
 
 def read_csv(path):
     with open(path, newline="") as handle:

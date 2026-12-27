@@ -21,9 +21,15 @@ feasible actions without new queries, and it yields the optimal thresholds once
 its comparisons hold. ECR-KL attains the optimal known-matroid regret
 coefficient $C^\star(\mu)$ while making finitely many oracle queries in expectation.
 
-This repository contains the simulators, the baselines (KL-greedy, KL-OSM, and
-MAUB), every saved run behind the tables and figures of the paper, and the
-scripts that rebuild those tables or rerun the experiments.
+This repository contains
+
+- **`ecrkl`**, a readable Python reference implementation of ECR-KL (Algorithm 1)
+  and of the baselines KL-greedy, KL-OSM, and MAUB. It takes exactly the same
+  decisions as the C++ engines of the paper, which the tests check run by run;
+- the C++ engines used for the experiments, including the practical variant of
+  Section 6, and a Python wrapper that runs them on any instance;
+- every saved run behind the tables and figures of the paper, with the scripts
+  that rebuild those tables or rerun the experiments.
 
 ## Main results
 
@@ -59,8 +65,32 @@ python -m venv .venv && source .venv/bin/activate
 make install          # pinned versions from requirements.txt
 ```
 
+`make install` also installs the reference package `ecrkl` in editable mode.
 Conda users can run `conda env create -f environment.yml` instead. Every script
 compiles the engine it needs, so there is no separate build step.
+
+## Reference implementation
+
+```python
+from ecrkl import BernoulliBandit, GraphicMatroid, ECRKL, KLGreedy, run
+
+# Arms are the edges of a graph; a basis is a spanning tree.
+matroid = GraphicMatroid([(0, 1), (1, 2), (0, 2), (2, 3), (1, 3), (0, 3)])
+means = [0.70, 0.45, 0.60, 0.40, 0.65, 0.35]
+
+for policy in (ECRKL, KLGreedy):
+    bandit = BernoulliBandit(means, matroid, seeds=2027)  # same reward streams for both
+    result = run(policy, bandit, horizon=50_000)
+    print(result.policy, result.regret, result.queries, result.external_queries)
+```
+
+To compare with the practical variant used in Section 6, run the C++ engine on the
+same instance: `ecrkl.engine.run_engine("practical", bandit, horizon)`.
+
+If you want to implement ECR-KL yourself, [`docs/implementing.md`](docs/implementing.md)
+specifies every step with its constants and tie-breaking rules, lists the usual
+pitfalls, and shows how to check your implementation against ours with a
+trajectory hash.
 
 ## Usage
 
@@ -68,8 +98,10 @@ compiles the engine it needs, so there is no separate build step.
 
 | Command | What it does | Time |
 |---|---|---|
+| `make example` | Run the quick-start example of the reference package | < 1 min |
+| `make compare` | Run the reference policies and the C++ engines side by side | < 1 min |
 | `make tables` | Rebuild Tables 2, 6–9, 19–21 and Figures 2–3 from the saved runs | < 1 min |
-| `make test` | Check that the saved runs give the numbers in the paper, that the engine sources match the recorded hashes, and that a rebuild reproduces the tracked summaries | < 1 min |
+| `make test` | Check the numbers of the paper, the recorded source hashes, table rebuilds, and that the reference package reproduces the engines run by run | < 1 min |
 | `make checks` | Exhaustive checks on all 216 small matroids and the core-policy diagnostic | about 1 min |
 | `make data serial-tables` | Download the serial-study records and rebuild Tables 10–18 and 22–25 | a few min |
 | `make replay-policy` | Replay all 1152 policy-comparison runs and compare every field | about 15 min |
@@ -82,6 +114,8 @@ paper to its records and commands, and lists all replays and reruns.
 
 ```text
 ECR_KL/
+├── src/ecrkl/           Python reference implementation: matroids, bandit, certificate, ECR-KL, baselines, engine wrapper
+├── examples/            Quick-start and engine-comparison scripts
 ├── policy_comparison/   C++ engines (ECR-KL, KL-greedy, structural cache), protocols, 1152 saved runs
 ├── analysis/            Rebuilds the policy-comparison tables and figures
 ├── refresh_study/       Refresh experiment: engine, protocol, 512 saved runs, analysis
@@ -100,6 +134,7 @@ downloads and verifies them.
 
 ## Documentation
 
+- [Implementing ECR-KL](docs/implementing.md): a step-by-step specification for reimplementation, and how to check it.
 - [Code guide](docs/code_guide.md): which C++ function implements each algorithm of the paper.
 - [Reproducing the paper](docs/reproducing.md): table-by-table commands, replays, reruns, and run times.
 - [Policies and baselines](docs/policies_and_baselines.md): record labels, practical ECR-KL, KL-OSM, and MAUB.
@@ -112,7 +147,10 @@ downloads and verifies them.
   of the code, not of the theory.
 - The engine sources are kept byte-identical to the versions that produced the
   saved runs, so their hashes match the frozen protocols. They are compact and
-  keep their historical file names. The code guide explains them.
+  keep their historical file names. The code guide explains them, and the Python
+  reference package gives a readable version of the core algorithm and baselines.
+- The reference package is written for clarity and is much slower than the
+  engines. The practical variant of Section 6 exists only in the engines.
 - Confidence intervals describe reward noise on fixed instances, which were not
   sampled from a population of matroids.
 
