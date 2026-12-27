@@ -8,7 +8,7 @@ triggers, how long the repair takes, and whether the repaired certificate is cor
 
 ## Design
 
-- `code/repair_engine.cpp` drives the learner of `parallel/code/product_support.hpp`
+- `code/repair_engine.cpp` drives the learner of `policy_comparison/code/product_support.hpp`
   without changing it. It only records event times (trigger, repair completion,
   builds) and stops a run $10^6$ rounds after its last build once a repair has completed.
 - Policies: the core algorithm (Algorithm 1) with uniform repair, and the same
@@ -28,6 +28,8 @@ completes, and the run ends with a correct certificate after two builds. The
 analysis scripts check that every repair lasts exactly (actions per cycle) × $m_{\rm rep}$ rounds.
 
 ## Commands
+
+Run from the repository root (`make tables` runs the two analysis scripts, and `make rerun-repair` and `make rerun-repair-large` run the two studies).
 
 ```sh
 python repair_study/code/analyze_repair.py          # rebuild Table 20 from saved runs

@@ -2,8 +2,15 @@ cff-version: 1.2.0
 message: "If you use this code or these experiment records, please cite the paper below."
 title: "ECR-KL: code and experiment records for Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
 type: software
+version: 1.0.0
+date-released: 2026-12-27
 license: MIT
 repository-code: "https://github.com/nguyennam2017/ECR_KL"
+keywords:
+  - bandits
+  - combinatorial semi-bandits
+  - matroids
+  - independence oracle
 authors:
   - family-names: Nguyen
     given-names: Nam
@@ -12,12 +19,16 @@ authors:
     given-names: Tuan
     affiliation: "Hanoi University of Science and Technology"
 preferred-citation:
-  type: conference-paper
+  type: article
   title: "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
   authors:
     - family-names: Nguyen
       given-names: Nam
     - family-names: Dam
       given-names: Tuan
-  collection-title: "International Conference on Learning Representations (ICLR)"
-  year: 2027
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.34328"
+  url: "https://arxiv.org/abs/2612.34328"

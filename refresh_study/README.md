@@ -35,7 +35,7 @@ KL-greedy. Intervals are 95% Student intervals over eight seed-level averages.
 
 ## Commands
 
-Rebuild the summaries, tables, and figures from the saved runs:
+Rebuild the summaries, tables, and figures from the saved runs (all three steps are part of `make tables`):
 
 ```sh
 python refresh_study/code/analyze_followup.py
@@ -64,7 +64,9 @@ Check count and regret identities, matched trajectories, oracle answers, and the
 python refresh_study/code/check_followup.py
 ```
 
-`run_followup.py` is the original runner. It refuses to start over an existing
+`freeze_followup.py` wrote the protocol before the study and is kept byte-identical to that
+version, because its hash is recorded in the protocol. It still refers to the folder by its
+former name (`parallel/`) and should not be run again. `run_followup.py` is the original runner. It refuses to start over an existing
 execution record unless `--resume` is given. The field `expected_query_bound`
 in the instance records refers to the Full-Order bound and is not a bound for
 the practical or refreshed policies.

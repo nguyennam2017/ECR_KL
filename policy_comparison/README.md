@@ -29,17 +29,18 @@ of the original protocol wording without changing it.
 
 ## Commands
 
-The paper's tables are rebuilt by `../analysis/code/make_submission_results.py`.
+The paper's tables are rebuilt by `../analysis/code/make_submission_results.py` (`make tables`).
+See [`../docs/code_guide.md`](../docs/code_guide.md) for a map from the algorithms of the paper to the engine functions.
 To compare a fresh simulation with the saved runs without overwriting them:
 
 ```sh
-python validation/code/reproduce_recorded.py --workers 8
+make replay-policy WORKERS=8
 ```
 
 To regenerate the saved outputs themselves (this overwrites `results/runs.json`
 and `results/flag_runs.json`, so keep a copy first):
 
 ```sh
-python parallel/code/run_round.py --workers 8
-python parallel/code/run_flag_baseline.py --workers 8
+python policy_comparison/code/run_round.py --workers 8
+python policy_comparison/code/run_flag_baseline.py --workers 8
 ```

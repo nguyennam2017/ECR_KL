@@ -4,6 +4,7 @@ This script never reads held-out results.  It writes the two development CSVs
 used by the plotting code and checks that the selected (h0, K) values match the
 frozen configuration distributed with this package.
 """
+
 from __future__ import annotations
 
 import json
@@ -32,12 +33,9 @@ def main() -> None:
         raise RuntimeError(f"Expected {expected} final records, found {len(final)}")
 
     final["rho_R"] = final.regret / (final.C_star * np.log(final.t))
-    by_fixture = (
-        final.groupby(["base_policy", "policy", "h0", "K", "fixture"], as_index=False)[
-            ["rho_R", "queries", "regret"]
-        ]
-        .mean()
-    )
+    by_fixture = final.groupby(["base_policy", "policy", "h0", "K", "fixture"], as_index=False)[
+        ["rho_R", "queries", "regret"]
+    ].mean()
     grid = (
         by_fixture.groupby(["base_policy", "policy", "h0", "K"], as_index=False)[
             ["rho_R", "queries", "regret"]
@@ -54,9 +52,7 @@ def main() -> None:
     for family in ["warm_target", "boot_target"]:
         candidates = grid[grid.base_policy == family].copy()
         best = candidates.rho_R.min()
-        candidates = candidates[candidates.rho_R <= best + 1e-9].sort_values(
-            ["queries", "h0", "K"]
-        )
+        candidates = candidates[candidates.rho_R <= best + 1e-9].sort_values(["queries", "h0", "K"])
         recomputed[family] = candidates.iloc[0].to_dict()
 
     for family, row in recomputed.items():

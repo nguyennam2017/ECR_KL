@@ -1,0 +1,48 @@
+[project]
+name = "ecr-kl-experiments"
+version = "1.0.0"
+description = "Simulators, baselines, and experiment records for ECR-KL (Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Nam Nguyen", email = "26nam.n@vinuni.edu.vn" },
+  { name = "Tuan Dam", email = "tuandq@soict.hust.edu.vn" },
+]
+keywords = ["bandits", "combinatorial semi-bandits", "matroids", "independence oracle", "KL-UCB"]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.0",
+  "matplotlib>=3.8",
+  "numba>=0.59",
+  "Pillow>=10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "black>=24"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.34328"
+Repository = "https://github.com/nguyennam2017/ECR_KL"
+
+# This repository is a collection of experiment scripts, not an installable library.
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+# Scripts whose SHA-256 is recorded in a frozen protocol or run manifest are kept
+# byte-identical to the versions that produced the saved records.
+force-exclude = '''
+(
+    policy_comparison/code/(enumerate_matroids|experiment_common)\.py
+  | refresh_study/code/freeze_followup\.py
+  | serial_studies/code/(analyze_stress_robustness|figure_style|freeze_adaptive_protocol|freeze_protocol|freeze_stress_protocol|make_adaptive_figures|make_query_scaling_figures|reference_adaptive|reference_learner|reference_stress|run_full_order_end_to_end|run_query_scaling|select_adaptive_prefix|summarize_adaptive_revision|summarize_experiments|test_adaptive_safeguards|validate_adaptive_revision|validate_experiments|validate_stress_reference)\.py
+)
+'''

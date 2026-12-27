@@ -1,0 +1,15 @@
+# Normalize line endings for text; shell scripts must stay LF on every platform.
+* text=auto eol=lf
+*.sh text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+
+# Saved run records: hide from language statistics and collapse in diffs.
+policy_comparison/results/** linguist-generated=true
+refresh_study/results/**     linguist-generated=true
+refresh_study/replay_smoke/** linguist-generated=true
+repair_study/results/**      linguist-generated=true
+repair_study/results_large/** linguist-generated=true
+validation/results/**        linguist-generated=true
+analysis/results/**          linguist-generated=true

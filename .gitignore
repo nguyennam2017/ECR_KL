@@ -28,3 +28,9 @@ serial_studies/code/simulator
 serial_studies/code/simulator_v148
 serial_studies/code/simulator_v149
 serial_studies/.smoke/
+
+# Tooling
+.pytest_cache/
+
+# Downloaded data archive (see `make data`)
+ECR-KL_serial_studies_results.zip

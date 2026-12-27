@@ -32,9 +32,17 @@ distributed as a separate archive, `ECR-KL_serial_studies_results.zip`, attached
 it inside this folder so that the records land in `serial_studies/results/`:
 
 ```sh
+make data            # from the repository root: download, unpack, and verify
+```
+
+or, by hand,
+
+```sh
 cd serial_studies
 unzip /path/to/ECR-KL_serial_studies_results.zip
 ```
+
+With the records in place, `make serial-tables` rebuilds Tables 10–18 and 22–25.
 
 The archive contains `results/<study>/` for each study above, with every
 trajectory, its specification, the summaries, and the generated table fragments,
