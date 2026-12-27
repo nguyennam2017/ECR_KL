@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "scope": "Every labeled loopless matroid with 2 <= d <= 5 and 1 <= r < d, every labeled weak order, and every optimal reference basis. Exact integer arithmetic for all asserted equalities.",
+  "by_dimension_rank": [
+    {
+      "d": 2,
+      "r": 1,
+      "matroids": 1,
+      "weak_orders": 3,
+      "instances": 3,
+      "nonunique_instances": 1,
+      "insertion_identities": 4,
+      "exchange_charge_inequalities": 6,
+      "zero_coefficient_with_suboptimal_actions": 0
+    },
+    {
+      "d": 3,
+      "r": 1,
+      "matroids": 1,
+      "weak_orders": 13,
+      "instances": 13,
+      "nonunique_instances": 4,
+      "insertion_identities": 36,
+      "exchange_charge_inequalities": 39,
+      "zero_coefficient_with_suboptimal_actions": 0
+    },
+    {
+      "d": 3,
+      "r": 2,
+      "matroids": 4,
+      "weak_orders": 13,
+      "instances": 52,
+      "nonunique_instances": 13,
+      "insertion_identities": 66,
+      "exchange_charge_inequalities": 117,
+      "zero_coefficient_with_suboptimal_actions": 3
+    },
+    {
+      "d": 4,
+      "r": 1,
+      "matroids": 1,
+      "weak_orders": 75,
+      "instances": 75,
+      "nonunique_instances": 23,
+      "insertion_identities": 312,
+      "exchange_charge_inequalities": 300,
+      "zero_coefficient_with_suboptimal_actions": 0
+    },
+    {
+      "d": 4,
+      "r": 2,
+      "matroids": 14,
+      "weak_orders": 75,
+      "instances": 1050,
+      "nonunique_instances": 294,
+      "insertion_identities": 2880,
+      "exchange_charge_inequalities": 4500,
+      "zero_coefficient_with_suboptimal_actions": 22
+    },
+    {
+      "d": 4,
+      "r": 3,
+      "matroids": 11,
+      "weak_orders": 75,
+      "instances": 825,
+      "nonunique_instances": 173,
+      "insertion_identities": 1016,
+      "exchange_charge_inequalities": 2100,
+      "zero_coefficient_with_suboptimal_actions": 82
+    },
+    {
+      "d": 5,
+      "r": 1,
+      "matroids": 1,
+      "weak_orders": 541,
+      "instances": 541,
+      "nonunique_instances": 166,
+      "insertion_identities": 3000,
+      "exchange_charge_inequalities": 2705,
+      "zero_coefficient_with_suboptimal_actions": 0
+    },
+    {
+      "d": 5,
+      "r": 2,
+      "matroids": 51,
+      "weak_orders": 541,
+      "instances": 27591,
+      "nonunique_instances": 7961,
+      "insertion_identities": 116220,
+      "exchange_charge_inequalities": 200170,
+      "zero_coefficient_with_suboptimal_actions": 120
+    },
+    {
+      "d": 5,
+      "r": 3,
+      "matroids": 106,
+      "weak_orders": 541,
+      "instances": 57346,
+      "nonunique_instances": 14986,
+      "insertion_identities": 154680,
+      "exchange_charge_inequalities": 335420,
+      "zero_coefficient_with_suboptimal_actions": 1630
+    },
+    {
+      "d": 5,
+      "r": 4,
+      "matroids": 26,
+      "weak_orders": 541,
+      "instances": 14066,
+      "nonunique_instances": 2661,
+      "insertion_identities": 17030,
+      "exchange_charge_inequalities": 40575,
+      "zero_coefficient_with_suboptimal_actions": 1765
+    }
+  ],
+  "totals": {
+    "matroids": 216,
+    "instances": 101562,
+    "nonunique_instances": 26282,
+    "insertion_identities": 295244,
+    "exchange_charge_inequalities": 585932,
+    "zero_coefficient_with_suboptimal_actions": 3622
+  },
+  "elapsed_seconds": 0.08801355300010982
+}

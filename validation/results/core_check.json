@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "trajectories": 24,
+  "reward_rounds": 4800000,
+  "completed_repairs": 16,
+  "unfinished_repairs": 0,
+  "simultaneous_outside_actions": 2723,
+  "elapsed_seconds": 0.6579815480004072,
+  "scope": "Finite accounting and feasibility checks of the main policy, without prefix, recognition, direct credits, packed schedules, or global warnings. Does not establish infinite-horizon convergence."
+}

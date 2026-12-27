@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "unique_trajectories": 1152,
+  "reward_rounds_in_records": 1152000000,
+  "max_regret_accounting_residual": 4.002686182502657e-09,
+  "greedy_hash_matches": 192,
+  "scope": "Recomputed from provided run-level records, not additional independent performance runs.",
+  "cap8_accounting_scope": "Post-hoc deterministic common-preprocessing comparison; uncached recognition calls are charged, and the original cache is restarted after failure.",
+  "diagnostic_normalization": {
+    "status": "passed",
+    "normalized_ecr_records": 768,
+    "family_rows": 5,
+    "recognized_records_with_null_certificate": 160
+  }
+}

@@ -1,0 +1,9 @@
+name: finite-structural-queries
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - cxx-compiler
+  - pip
+  - pip:
+      - -r requirements.txt

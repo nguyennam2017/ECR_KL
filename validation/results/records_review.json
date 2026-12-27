@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "scope": "Recompute saved summaries and replay the 24 core-policy trajectories.\n\nThis check does not rerun the 1,152-trajectory performance experiment and does\nnot add independent statistical samples. All original records are read-only.\n",
+  "performance_records_checked": 1152,
+  "max_regret_accounting_residual": 4.002686182502657e-09,
+  "max_summary_difference": 4.547473508864641e-13,
+  "exact_greedy_pairs_checked": 192,
+  "core_replay_trajectories": 24,
+  "core_replay_reward_rounds": 4800000,
+  "policy_source_sha256": {
+    "structure_reference.cpp": "7e7512d79b469db10d595cafdf3c8237200003824f6bf2a08a7d1398b2104bb6",
+    "structure_support.hpp": "4a2fe71e86f35e4535e4918da1b4fae6354afbb4b59b2fa048c46d8e5e5ae26a",
+    "product_support.hpp": "102800d79eaa12e4679b60773ecc8293933282371f6a445a3f795e145e596362",
+    "flag_greedy.cpp": "d3a26faa3de7dafca8d8e88d3c0121c97f810b909827811cba60bc1f8e85d537",
+    "packed_unit.cpp": "5650652d6247b011579256a360ab21b33957b87c9653d17ad2431e23f2cca094",
+    "revision_base.hpp": "876500d654038626bc21b32601103a3c3ee6e7ae5ae7dc0fd36daad248829f09",
+    "budget_support.hpp": "1e66f7532756d0723cd3fd13f3e8d5e3ce7f5b7f9887ab2a5481088ebad9deec",
+    "oracle_check.cpp": "c7832fad769ab5d929d9b39da0e86c2c724b51b0ed505ae0b96700d93997e44a",
+    "simulator_core_v149.cpp": "c6c4f2fc7881f004cc652e92611ca765e2f49ff2348f88df7c1452d679541e93",
+    "product_engine.cpp": "b487adff88ffffbe6161949034a6367848f6947474a95a4b346c8676aec9b38a"
+  },
+  "core_replay_records": [
+    {
+      "record": "all_equal_s701.json",
+      "T": 200000,
+      "hash": "16707614071332085918"
+    },
+    {
+      "record": "all_equal_s702.json",
+      "T": 200000,
+      "hash": "16826401436458051154"
+    },
+    {
+      "record": "all_equal_s703.json",
+      "T": 200000,
+      "hash": "11375572755128127530"
+    },
+    {
+      "record": "all_equal_s704.json",
+      "T": 200000,
+      "hash": "17334261711881426616"
+    },
+    {
+      "record": "chain_inversion_cold_s701.json",
+      "T": 200000,
+      "hash": "7910149745787221500"
+    },
+    {
+      "record": "chain_inversion_cold_s702.json",
+      "T": 200000,
+      "hash": "12526520563928883307"
+    },
+    {
+      "record": "chain_inversion_cold_s703.json",
+      "T": 200000,
+      "hash": "6816898867101167354"
+    },
+    {
+      "record": "chain_inversion_cold_s704.json",
+      "T": 200000,
+      "hash": "13126423035435195622"
+    },
+    {
+      "record": "nonunique_positive_coefficient_s701.json",
+      "T": 200000,
+      "hash": "9873830361141187936"
+    },
+    {
+      "record": "nonunique_positive_coefficient_s702.json",
+      "T": 200000,
+      "hash": "9883476247377453375"
+    },
+    {
+      "record": "nonunique_positive_coefficient_s703.json",
+      "T": 200000,
+      "hash": "3465908073611312393"
+    },
+    {
+      "record": "nonunique_positive_coefficient_s704.json",
+      "T": 200000,
+      "hash": "3245184807138298135"
+    },
+    {
+      "record": "nonunique_zero_coefficient_cold_s701.json",
+      "T": 200000,
+      "hash": "210679737412145098"
+    },
+    {
+      "record": "nonunique_zero_coefficient_cold_s702.json",
+      "T": 200000,
+      "hash": "15515130697631944567"
+    },
+    {
+      "record": "nonunique_zero_coefficient_cold_s703.json",
+      "T": 200000,
+      "hash": "12881539128066694479"
+    },
+    {
+      "record": "nonunique_zero_coefficient_cold_s704.json",
+      "T": 200000,
+      "hash": "17777497697344348219"
+    },
+    {
+      "record": "simultaneous_improvements_s701.json",
+      "T": 200000,
+      "hash": "13199510006985741804"
+    },
+    {
+      "record": "simultaneous_improvements_s702.json",
+      "T": 200000,
+      "hash": "14253219968234301269"
+    },
+    {
+      "record": "simultaneous_improvements_s703.json",
+      "T": 200000,
+      "hash": "11921769908101870186"
+    },
+    {
+      "record": "simultaneous_improvements_s704.json",
+      "T": 200000,
+      "hash": "7298111090297115414"
+    },
+    {
+      "record": "unique_tied_optimum_cold_s701.json",
+      "T": 200000,
+      "hash": "2242665051173576819"
+    },
+    {
+      "record": "unique_tied_optimum_cold_s702.json",
+      "T": 200000,
+      "hash": "7420998679306497518"
+    },
+    {
+      "record": "unique_tied_optimum_cold_s703.json",
+      "T": 200000,
+      "hash": "8544098242252128383"
+    },
+    {
+      "record": "unique_tied_optimum_cold_s704.json",
+      "T": 200000,
+      "hash": "12670746432154042325"
+    }
+  ],
+  "elapsed_seconds": 5.447469904000059
+}

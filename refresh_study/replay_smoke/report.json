@@ -1,0 +1,16 @@
+{
+  "all_selected_runs_exact": true,
+  "checked_runs": 4,
+  "available_runs": 512,
+  "full_replay": false,
+  "reward_rounds": 4000000,
+  "protocol_sha256": "9fae71821f4af99bf1e6fb8ab40ad3a92a2ea76ae9f74d5f4392bfab250446a5",
+  "seconds": 3.4043465190000006,
+  "keys": [
+    "graphic_d16_top0_g01_s731301_parallel",
+    "graphic_d16_top0_g01_s731301_refresh",
+    "graphic_d16_top0_g01_s731301_greedy",
+    "graphic_d16_top0_g01_s731301_flag"
+  ],
+  "interpretation": "Same-stream deterministic checks, not independent performance samples."
+}

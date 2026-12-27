@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "Every labeled loopless matroid with 2<=d<=5; every ordered basis, every priority, all group-product bases and all weak mean orderings. Separately, 10,000 random demand schedules.",
+  "counts": {
+    "matroids": 216,
+    "ordered_bases": 6580,
+    "product_bases": 21194,
+    "greedy_orders": 758938,
+    "first_occurrence_reuses": 86086,
+    "greedy_verifier_hits": 369106,
+    "correct_certificate_vectors": 219648,
+    "loss_identity_checks": 11085882
+  },
+  "schedule_tests": 10000,
+  "elapsed_seconds": 2.0544487450001725
+}

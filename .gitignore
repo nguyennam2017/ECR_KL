@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Compiled engines (every script compiles its own)
+*.o
+*.out
+parallel/results/product_engine
+parallel/results/flag_greedy
+parallel/results/*_engine
+refresh_study/results/refresh_engine
+repair_study/results*/repair_engine
+validation/results/**/engine*
+
+# Outputs of replays and serial-study reruns
+validation/results/full_replay/
+refresh_study/replay/
+serial_studies/results/
+serial_studies/figures/
+serial_studies/checks/
+
+# OS files
+.DS_Store
+Thumbs.db
+serial_studies/code/simulator
+serial_studies/code/simulator_v148
+serial_studies/code/simulator_v149
+serial_studies/.smoke/

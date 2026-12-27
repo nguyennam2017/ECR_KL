@@ -1,0 +1,1010 @@
+[
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 76.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 70.5,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "product_only",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 76.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 70.5,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 76.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 70.5,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "product_full",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 76.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 70.5,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 23001380.5625,
+      "half_width": 789.4097848693746,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 122428.75,
+      "half_width": 12514.30449021043,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 4385.332347191262,
+      "half_width": 555.2221897330436,
+      "n": 8
+    },
+    "queries": {
+      "mean": 599.46875,
+      "half_width": 5.006708344384362,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 437.0625,
+      "half_width": 11.281719897691543,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "product_only",
+    "regret": {
+      "mean": 3632.973869867523,
+      "half_width": 294.3021022354952,
+      "n": 8
+    },
+    "queries": {
+      "mean": 602.375,
+      "half_width": 9.92153920439393,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 425.90625,
+      "half_width": 7.277925776284874,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 3830.4212311118895,
+      "half_width": 619.0456721252328,
+      "n": 8
+    },
+    "queries": {
+      "mean": 567.28125,
+      "half_width": 20.036627055265264,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 426.96875,
+      "half_width": 14.06690490468741,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "product_full",
+    "regret": {
+      "mean": 3574.8229847846374,
+      "half_width": 125.78252408421078,
+      "n": 8
+    },
+    "queries": {
+      "mean": 564.25,
+      "half_width": 11.351889697143063,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 418.78125,
+      "half_width": 13.485725993700528,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 2894.662824868741,
+      "half_width": 109.79899709303827,
+      "n": 8
+    },
+    "queries": {
+      "mean": 19514502.78125,
+      "half_width": 3318.4624393154204,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 114013.1875,
+      "half_width": 3559.5018203562595,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 4663.0830863174015,
+      "half_width": 733.8405369033183,
+      "n": 8
+    },
+    "queries": {
+      "mean": 575.9375,
+      "half_width": 7.165427069249296,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 390.84375,
+      "half_width": 11.02557422838481,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "product_only",
+    "regret": {
+      "mean": 4029.244325476212,
+      "half_width": 373.1436585699017,
+      "n": 8
+    },
+    "queries": {
+      "mean": 574.96875,
+      "half_width": 6.589882215785668,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 386.3125,
+      "half_width": 6.844721860466097,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 4702.313023967583,
+      "half_width": 745.2390155566519,
+      "n": 8
+    },
+    "queries": {
+      "mean": 524.1875,
+      "half_width": 9.647125400469761,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 379.125,
+      "half_width": 17.07897410684091,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "product_full",
+    "regret": {
+      "mean": 4118.972757979269,
+      "half_width": 247.25094188660145,
+      "n": 8
+    },
+    "queries": {
+      "mean": 535.25,
+      "half_width": 9.764945228721203,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 374.75,
+      "half_width": 10.524048590326178,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 3313.607293549472,
+      "half_width": 155.05556823273741,
+      "n": 8
+    },
+    "queries": {
+      "mean": 15981584.40625,
+      "half_width": 4549.781018339344,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 10877.6875,
+      "half_width": 472.4982172958757,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 3584.537584849605,
+      "half_width": 473.06016899120584,
+      "n": 8
+    },
+    "queries": {
+      "mean": 635.625,
+      "half_width": 4.881194312829501,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 456.5625,
+      "half_width": 9.537831805404258,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "product_only",
+    "regret": {
+      "mean": 3309.559816415939,
+      "half_width": 371.68532974127373,
+      "n": 8
+    },
+    "queries": {
+      "mean": 636.03125,
+      "half_width": 8.828858688135368,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 445.84375,
+      "half_width": 8.91852352179398,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 3861.8531158714727,
+      "half_width": 720.8020402091977,
+      "n": 8
+    },
+    "queries": {
+      "mean": 594.875,
+      "half_width": 18.97858247392561,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 452.34375,
+      "half_width": 9.658883219604888,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "product_full",
+    "regret": {
+      "mean": 3206.3920363220814,
+      "half_width": 219.48988299609613,
+      "n": 8
+    },
+    "queries": {
+      "mean": 576.625,
+      "half_width": 21.46730385847165,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 428.3125,
+      "half_width": 12.71954877567291,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 2907.1991637915826,
+      "half_width": 78.5402362028914,
+      "n": 8
+    },
+    "queries": {
+      "mean": 21999753.21875,
+      "half_width": 58.83450168502979,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 67489.9375,
+      "half_width": 2425.7684861752427,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 5053.484605002797,
+      "half_width": 802.460084456331,
+      "n": 8
+    },
+    "queries": {
+      "mean": 606.25,
+      "half_width": 7.410533427603723,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 432.65625,
+      "half_width": 6.190968884334985,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "product_only",
+    "regret": {
+      "mean": 4072.8655442910126,
+      "half_width": 399.4467206393149,
+      "n": 8
+    },
+    "queries": {
+      "mean": 614.5,
+      "half_width": 3.690077672213465,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 427.78125,
+      "half_width": 6.773867946987119,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 5187.633809131821,
+      "half_width": 787.408107150489,
+      "n": 8
+    },
+    "queries": {
+      "mean": 561.9375,
+      "half_width": 20.579700986205086,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 421.84375,
+      "half_width": 12.740229961169101,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "product_full",
+    "regret": {
+      "mean": 4087.774295976341,
+      "half_width": 407.37105646569677,
+      "n": 8
+    },
+    "queries": {
+      "mean": 570.1875,
+      "half_width": 26.284789420668112,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 413.96875,
+      "half_width": 15.68332749451128,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 3371.41330465389,
+      "half_width": 155.96705577966043,
+      "n": 8
+    },
+    "queries": {
+      "mean": 20498278.21875,
+      "half_width": 568.7165085865955,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 61662.625,
+      "half_width": 3264.8859771547063,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 193.0625000000001,
+      "half_width": 12.730435863206221,
+      "n": 8
+    },
+    "queries": {
+      "mean": 112.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 32.9375,
+      "half_width": 3.0179371019626173,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "product_only",
+    "regret": {
+      "mean": 193.0625000000001,
+      "half_width": 12.730435863206221,
+      "n": 8
+    },
+    "queries": {
+      "mean": 112.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 32.9375,
+      "half_width": 3.0179371019626173,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 193.0625000000001,
+      "half_width": 12.730435863206221,
+      "n": 8
+    },
+    "queries": {
+      "mean": 85.75,
+      "half_width": 7.553987176807274,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 32.9375,
+      "half_width": 3.0179371019626173,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "product_full",
+    "regret": {
+      "mean": 193.0625000000001,
+      "half_width": 12.730435863206221,
+      "n": 8
+    },
+    "queries": {
+      "mean": 88.0,
+      "half_width": 8.043695632062944,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 33.8125,
+      "half_width": 3.2985199143969677,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 194.62500000000017,
+      "half_width": 14.545854543458033,
+      "n": 8
+    },
+    "queries": {
+      "mean": 4000000.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 153.0,
+      "half_width": 11.122534949743187,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 34.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 23.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "product_only",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 34.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 23.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 34.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 23.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "product_full",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 34.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 23.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 9999643.875,
+      "half_width": 204.45378967621667,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 10545.75,
+      "half_width": 801.8577897419351,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "previous_hybrid",
+    "regret": {
+      "mean": 251.375,
+      "half_width": 34.91868485503605,
+      "n": 8
+    },
+    "queries": {
+      "mean": 188.25,
+      "half_width": 1.0715613632272303,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 33.75,
+      "half_width": 1.4651677670958132,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "product_only",
+    "regret": {
+      "mean": 251.17499999999995,
+      "half_width": 34.83749724234365,
+      "n": 8
+    },
+    "queries": {
+      "mean": 187.625,
+      "half_width": 1.1770221121215159,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 33.75,
+      "half_width": 1.5317999712271697,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "packed_reuse",
+    "regret": {
+      "mean": 251.375,
+      "half_width": 34.91868485503605,
+      "n": 8
+    },
+    "queries": {
+      "mean": 118.125,
+      "half_width": 20.842817651960043,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 33.75,
+      "half_width": 1.4651677670958132,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "product_full",
+    "regret": {
+      "mean": 251.17499999999995,
+      "half_width": 34.83749724234365,
+      "n": 8
+    },
+    "queries": {
+      "mean": 112.75,
+      "half_width": 18.078995577430984,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 33.5,
+      "half_width": 1.482106685520745,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "matched_greedy",
+    "regret": {
+      "mean": 251.79999999999998,
+      "half_width": 35.221223656158244,
+      "n": 8
+    },
+    "queries": {
+      "mean": 10999940.625,
+      "half_width": 45.47992782436071,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 210.25,
+      "half_width": 43.09651071484012,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "reused_stress",
+    "family": "partition",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 2459.898972163979,
+      "half_width": 91.27861871794983,
+      "n": 8
+    },
+    "queries": {
+      "mean": 76.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 70.5,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "reused_stress",
+    "family": "graphic",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 2894.662824868741,
+      "half_width": 109.79899709303827,
+      "n": 8
+    },
+    "queries": {
+      "mean": 11017.71875,
+      "half_width": 546.3900472992555,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 8416.3125,
+      "half_width": 414.98352226707715,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "binary_linear",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 3313.607293549472,
+      "half_width": 155.05556823273741,
+      "n": 8
+    },
+    "queries": {
+      "mean": 26452.71875,
+      "half_width": 1091.001825549069,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 18661.28125,
+      "half_width": 776.2000301025287,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "capacity_two",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 2907.1991637915826,
+      "half_width": 78.5402362028914,
+      "n": 8
+    },
+    "queries": {
+      "mean": 14282.3125,
+      "half_width": 1053.1492946246105,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 11044.46875,
+      "half_width": 899.7358408876325,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "new_families",
+    "family": "sparse_paving",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 3371.41330465389,
+      "half_width": 155.96705577966043,
+      "n": 8
+    },
+    "queries": {
+      "mean": 18414.8125,
+      "half_width": 1583.8369384658342,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 14408.59375,
+      "half_width": 1353.9637026637179,
+      "n": 8
+    },
+    "n": 32
+  },
+  {
+    "suite": "ties",
+    "family": "uniform",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 194.62500000000017,
+      "half_width": 14.545854543458033,
+      "n": 8
+    },
+    "queries": {
+      "mean": 4363.75,
+      "half_width": 399.4669960249717,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 564.4375,
+      "half_width": 38.48125482592293,
+      "n": 8
+    },
+    "n": 16
+  },
+  {
+    "suite": "ties",
+    "family": "partition",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 242.92499999999978,
+      "half_width": 25.180740399996473,
+      "n": 8
+    },
+    "queries": {
+      "mean": 34.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 23.0,
+      "half_width": 0.0,
+      "n": 8
+    },
+    "n": 8
+  },
+  {
+    "suite": "ties",
+    "family": "graphic",
+    "label": "flag_greedy",
+    "regret": {
+      "mean": 251.79999999999998,
+      "half_width": 35.221223656158244,
+      "n": 8
+    },
+    "queries": {
+      "mean": 1417.125,
+      "half_width": 132.6099187580929,
+      "n": 8
+    },
+    "dominance16_queries": {
+      "mean": 341.625,
+      "half_width": 59.79898088187951,
+      "n": 8
+    },
+    "n": 8
+  }
+]

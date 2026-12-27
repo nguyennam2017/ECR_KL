@@ -1,0 +1,476 @@
+{
+  "reused_stress": {
+    "previous_hybrid": {
+      "regret": {
+        "mean": 3422.6156596776204,
+        "half_width": 273.3176518196089,
+        "n": 8
+      },
+      "queries": {
+        "mean": 337.734375,
+        "half_width": 2.503354172192181,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 253.78125,
+        "half_width": 5.640859948845772,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 55.0,
+      "recognized": 32.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 25.0,
+      "mixture_rebuilds": 25.0,
+      "multi_actions": 31968053.0,
+      "trajectories": 64
+    },
+    "product_only": {
+      "regret": {
+        "mean": 3046.436421015751,
+        "half_width": 149.7051916901005,
+        "n": 8
+      },
+      "queries": {
+        "mean": 339.1875,
+        "half_width": 4.960769602196965,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 248.203125,
+        "half_width": 3.638962888142437,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 57.0,
+      "recognized": 32.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 27.0,
+      "mixture_rebuilds": 27.0,
+      "multi_actions": 32369292.0,
+      "trajectories": 64
+    },
+    "packed_reuse": {
+      "regret": {
+        "mean": 3145.160101637934,
+        "half_width": 289.17652869795137,
+        "n": 8
+      },
+      "queries": {
+        "mean": 321.640625,
+        "half_width": 10.018313527632632,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 248.734375,
+        "half_width": 7.033452452343705,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 55.0,
+      "recognized": 32.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 25.0,
+      "direct_rebuilds": 24.0,
+      "mixture_rebuilds": 24.0,
+      "multi_actions": 31968593.0,
+      "trajectories": 64
+    },
+    "product_full": {
+      "regret": {
+        "mean": 3017.3609784743085,
+        "half_width": 84.33945523280116,
+        "n": 8
+      },
+      "queries": {
+        "mean": 320.125,
+        "half_width": 5.675944848571532,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 244.640625,
+        "half_width": 6.742862996850264,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 58.0,
+      "recognized": 32.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 35.0,
+      "direct_rebuilds": 29.0,
+      "mixture_rebuilds": 29.0,
+      "multi_actions": 32309177.0,
+      "trajectories": 64
+    },
+    "matched_greedy": {
+      "regret": {
+        "mean": 2677.28089851636,
+        "half_width": 83.23851860275198,
+        "n": 8
+      },
+      "queries": {
+        "mean": 21257941.671875,
+        "half_width": 1968.6771596406165,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 118220.96875,
+        "half_width": 6502.6252013787225,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 64.0,
+      "recognized": 0.0,
+      "basis_optimal": 64.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 0.0,
+      "trajectories": 64
+    },
+    "flag_greedy": {
+      "regret": {
+        "mean": 2677.28089851636,
+        "half_width": 83.23851860275198,
+        "n": 8
+      },
+      "queries": {
+        "mean": 5546.859375,
+        "half_width": 273.19502364962773,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 4243.40625,
+        "half_width": 207.49176113353857,
+        "n": 8
+      },
+      "active_repair": null,
+      "certificate_correct": null,
+      "recognized": 32.0,
+      "basis_optimal": null,
+      "reused_builds": null,
+      "direct_rebuilds": null,
+      "mixture_rebuilds": null,
+      "multi_actions": null,
+      "trajectories": 64
+    }
+  },
+  "new_families": {
+    "previous_hybrid": {
+      "regret": {
+        "mean": 4433.701758723268,
+        "half_width": 420.53160977100043,
+        "n": 8
+      },
+      "queries": {
+        "mean": 605.9375,
+        "half_width": 3.7576220211407083,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 426.6875,
+        "half_width": 5.370184065544056,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 65.0,
+      "recognized": 0.0,
+      "basis_optimal": 96.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 84.0,
+      "mixture_rebuilds": 84.0,
+      "multi_actions": 0.0,
+      "trajectories": 96
+    },
+    "product_only": {
+      "regret": {
+        "mean": 3803.889895394388,
+        "half_width": 222.5382224619359,
+        "n": 8
+      },
+      "queries": {
+        "mean": 608.5,
+        "half_width": 3.9965975220882166,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 419.9791666666667,
+        "half_width": 3.9452167649515744,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 57.0,
+      "recognized": 0.0,
+      "basis_optimal": 96.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 86.0,
+      "mixture_rebuilds": 86.0,
+      "multi_actions": 1848854.0,
+      "trajectories": 96
+    },
+    "packed_reuse": {
+      "regret": {
+        "mean": 4583.933316323624,
+        "half_width": 455.77532633661565,
+        "n": 8
+      },
+      "queries": {
+        "mean": 560.3333333333333,
+        "half_width": 11.141221389701023,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 417.77083333333337,
+        "half_width": 8.291398026194567,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 66.0,
+      "recognized": 0.0,
+      "basis_optimal": 96.0,
+      "reused_builds": 111.0,
+      "direct_rebuilds": 86.0,
+      "mixture_rebuilds": 86.0,
+      "multi_actions": 2530.0,
+      "trajectories": 96
+    },
+    "product_full": {
+      "regret": {
+        "mean": 3804.3796967592307,
+        "half_width": 246.49890076959196,
+        "n": 8
+      },
+      "queries": {
+        "mean": 560.6875,
+        "half_width": 10.364031145881649,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 405.67708333333337,
+        "half_width": 5.133687014887433,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 61.0,
+      "recognized": 0.0,
+      "basis_optimal": 96.0,
+      "reused_builds": 113.0,
+      "direct_rebuilds": 88.0,
+      "mixture_rebuilds": 88.0,
+      "multi_actions": 1436526.0,
+      "trajectories": 96
+    },
+    "matched_greedy": {
+      "regret": {
+        "mean": 3197.406587331648,
+        "half_width": 78.65901018444734,
+        "n": 8
+      },
+      "queries": {
+        "mean": 19493205.28125,
+        "half_width": 1520.5258294885716,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 46676.75,
+        "half_width": 1101.8863472320152,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 96.0,
+      "recognized": 0.0,
+      "basis_optimal": 94.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 0.0,
+      "trajectories": 96
+    },
+    "flag_greedy": {
+      "regret": {
+        "mean": 3197.406587331648,
+        "half_width": 78.65901018444734,
+        "n": 8
+      },
+      "queries": {
+        "mean": 19716.614583333336,
+        "half_width": 383.32067365235474,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 14704.78125,
+        "half_width": 343.0090901001589,
+        "n": 8
+      },
+      "active_repair": null,
+      "certificate_correct": null,
+      "recognized": 0.0,
+      "basis_optimal": null,
+      "reused_builds": null,
+      "direct_rebuilds": null,
+      "mixture_rebuilds": null,
+      "multi_actions": null,
+      "trajectories": 96
+    }
+  },
+  "ties": {
+    "previous_hybrid": {
+      "regret": {
+        "mean": 220.10625,
+        "half_width": 13.26589801797414,
+        "n": 8
+      },
+      "queries": {
+        "mean": 111.5625,
+        "half_width": 0.26789034080680757,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 30.65625,
+        "half_width": 1.7555639571094612,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 32.0,
+      "recognized": 8.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 5597484.0,
+      "trajectories": 32
+    },
+    "product_only": {
+      "regret": {
+        "mean": 220.05625,
+        "half_width": 13.210329311089776,
+        "n": 8
+      },
+      "queries": {
+        "mean": 111.40625,
+        "half_width": 0.29425552803037897,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 30.65625,
+        "half_width": 1.7014085787279296,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 32.0,
+      "recognized": 8.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 5598404.0,
+      "trajectories": 32
+    },
+    "packed_reuse": {
+      "regret": {
+        "mean": 220.10625,
+        "half_width": 13.26589801797414,
+        "n": 8
+      },
+      "queries": {
+        "mean": 80.90625,
+        "half_width": 7.473372324686995,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 30.65625,
+        "half_width": 1.7555639571094612,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 32.0,
+      "recognized": 8.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 63.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 5597556.0,
+      "trajectories": 32
+    },
+    "product_full": {
+      "regret": {
+        "mean": 220.05625,
+        "half_width": 13.210329311089776,
+        "n": 8
+      },
+      "queries": {
+        "mean": 80.6875,
+        "half_width": 7.407796077301946,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 31.03125,
+        "half_width": 1.757340394656916,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 32.0,
+      "recognized": 8.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 62.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 5598184.0,
+      "trajectories": 32
+    },
+    "matched_greedy": {
+      "regret": {
+        "mean": 220.99375,
+        "half_width": 14.448682032887525,
+        "n": 8
+      },
+      "queries": {
+        "mean": 7249896.125,
+        "half_width": 58.627896417528966,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 2765.5,
+        "half_width": 204.47115628120784,
+        "n": 8
+      },
+      "active_repair": 0.0,
+      "certificate_correct": 32.0,
+      "recognized": 0.0,
+      "basis_optimal": 32.0,
+      "reused_builds": 0.0,
+      "direct_rebuilds": 0.0,
+      "mixture_rebuilds": 0.0,
+      "multi_actions": 0.0,
+      "trajectories": 32
+    },
+    "flag_greedy": {
+      "regret": {
+        "mean": 220.99375,
+        "half_width": 14.448682032887525,
+        "n": 8
+      },
+      "queries": {
+        "mean": 2544.65625,
+        "half_width": 181.6703930924965,
+        "n": 8
+      },
+      "dominance16_queries": {
+        "mean": 373.375,
+        "half_width": 19.299425083034738,
+        "n": 8
+      },
+      "active_repair": null,
+      "certificate_correct": null,
+      "recognized": 8.0,
+      "basis_optimal": null,
+      "reused_builds": null,
+      "direct_rebuilds": null,
+      "mixture_rebuilds": null,
+      "multi_actions": null,
+      "trajectories": 32
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "selected_utc": "2026-09-16T09:58:27.310624+00:00",
+  "development_data_sha256": "8aa2f030dcd019f911b41ff3d74cbc78d9ba9a70434d24a05ee4227ff3772ab3",
+  "configuration_sha256": "268c17e3343038dcf8ee17df0ceebf85f53808268c749c7d375923752d5fc2c0",
+  "criterion": "Within each prefix family, minimize the arithmetic mean across six development fixtures of seed-mean R/(C_star log T), using targeted refinement. Ties within 1e-9 break by mean queries, then h0, then K. Apply selected prefix unchanged to both refinement variants. No held-out re-selection.",
+  "selected": {
+    "warm_target": {
+      "base_policy": "warm_target",
+      "policy": "warm_target_h2048",
+      "h0": 2048,
+      "K": 0,
+      "rho_R": 2.005268923367505,
+      "queries": 11596.208333333334,
+      "regret": 358.823112259065
+    },
+    "boot_target": {
+      "base_policy": "boot_target",
+      "policy": "boot_target_h2048_k8",
+      "h0": 2048,
+      "K": 8,
+      "rho_R": 2.280369948438604,
+      "queries": 115.6875,
+      "regret": 399.7664014056438
+    }
+  },
+  "held_out_data_accessed": false,
+  "selection_script_sha256": "a49e62ce98f49efa31bc778e8860e221cc650cb06c9c7e54693229e160cbcec2"
+}

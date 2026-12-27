@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "deterministic_mock_reward_tests": 1000,
+  "accepted_candidates": 500,
+  "completed_false_tie_fallbacks": 500,
+  "schedule_rounds": 29923
+}

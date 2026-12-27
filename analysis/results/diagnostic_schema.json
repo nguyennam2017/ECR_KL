@@ -1,0 +1,7 @@
+{
+  "structure_identified": "Exact structural recognition succeeded; not a mean comparison.",
+  "mean_certificate_active": "Neither recognized mode nor an active repair.",
+  "active_mean_certificate_correct": "True/false only when active, otherwise null.",
+  "legacy_certificate_correct": "Retained only in archived raw records; never treated as an active-certificate predicate.",
+  "scope": "Derived diagnostics and deterministic query accounting; no new reward simulations."
+}

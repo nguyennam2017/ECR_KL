@@ -1,0 +1,1160 @@
+{
+  "status": "passed",
+  "trajectories": 192,
+  "reward_rounds": 192000000,
+  "scope": "Identical full action/reward hashes, per-arm counts and sums, and pseudo-regret for exact greedy with/without the flag verifier.",
+  "checks": [
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204001,
+      "hash": "3131015146493347036"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204002,
+      "hash": "14734776890641135207"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204003,
+      "hash": "7170183951613828592"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204004,
+      "hash": "17650116145581516193"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204005,
+      "hash": "12610729169845111353"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204006,
+      "hash": "5847349291591970977"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204007,
+      "hash": "4512073442575593008"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g02",
+      "seed": 204008,
+      "hash": "17962856954879055867"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204001,
+      "hash": "1451338229635292113"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204002,
+      "hash": "12337244703918354676"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204003,
+      "hash": "1497184838958322131"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204004,
+      "hash": "1483064925053703909"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204005,
+      "hash": "5905457847450215120"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204006,
+      "hash": "11668540506442950577"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204007,
+      "hash": "1944340370688255891"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d16_g05",
+      "seed": 204008,
+      "hash": "6037420844089690889"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204001,
+      "hash": "4119273599883789797"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204002,
+      "hash": "12953241689736866410"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204003,
+      "hash": "12726343277904290554"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204004,
+      "hash": "14102579022044655057"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204005,
+      "hash": "2699142417372954590"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204006,
+      "hash": "1041461603081539327"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204007,
+      "hash": "7406526110157669882"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g02",
+      "seed": 204008,
+      "hash": "7460713430412339768"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204001,
+      "hash": "14181242007222143830"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204002,
+      "hash": "11386281531471194290"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204003,
+      "hash": "5287997774050440478"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204004,
+      "hash": "14933831703081892629"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204005,
+      "hash": "10664651282255896064"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204006,
+      "hash": "10849457666719434439"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204007,
+      "hash": "1111822238670928332"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "partition_d32_g05",
+      "seed": 204008,
+      "hash": "15315927931728448342"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204001,
+      "hash": "3348913129083193827"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204002,
+      "hash": "5117354818994907242"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204003,
+      "hash": "2493626413275623566"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204004,
+      "hash": "4052411733066262411"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204005,
+      "hash": "16718378532741316570"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204006,
+      "hash": "5540482799681341540"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204007,
+      "hash": "232491527788155311"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g02",
+      "seed": 204008,
+      "hash": "15897011279157401778"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204001,
+      "hash": "14817730257115688130"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204002,
+      "hash": "2635509654338035381"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204003,
+      "hash": "3366133007024338741"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204004,
+      "hash": "7992446403325343890"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204005,
+      "hash": "7448054902643220126"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204006,
+      "hash": "4019818707217141885"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204007,
+      "hash": "619796798725975274"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d16_g05",
+      "seed": 204008,
+      "hash": "432362459860257703"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204001,
+      "hash": "146698760487446163"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204002,
+      "hash": "17778991909000424839"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204003,
+      "hash": "1783075852942520867"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204004,
+      "hash": "1367671049231019286"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204005,
+      "hash": "11775778923655995987"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204006,
+      "hash": "8095663503556941022"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204007,
+      "hash": "146948648014853330"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g02",
+      "seed": 204008,
+      "hash": "9410989582765195233"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204001,
+      "hash": "7205878486180190010"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204002,
+      "hash": "9116047843543105077"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204003,
+      "hash": "9708715269532425220"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204004,
+      "hash": "5571381326511012281"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204005,
+      "hash": "10475568529401682814"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204006,
+      "hash": "15184286413648180587"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204007,
+      "hash": "18112037718356974659"
+    },
+    {
+      "suite": "reused_stress",
+      "fixture": "graphic_d32_g05",
+      "seed": 204008,
+      "hash": "17193400942523503842"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204101,
+      "hash": "8824129069650594724"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204102,
+      "hash": "4647820176280437040"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204103,
+      "hash": "15802764667903524920"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204104,
+      "hash": "8001751981242652412"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204105,
+      "hash": "9247959169426002707"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204106,
+      "hash": "14667729711969832865"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204107,
+      "hash": "1056750150000959838"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g02",
+      "seed": 204108,
+      "hash": "10609878927494254732"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204101,
+      "hash": "533756075980567962"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204102,
+      "hash": "10261083112772109277"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204103,
+      "hash": "6921993311017708940"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204104,
+      "hash": "8997177344031573321"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204105,
+      "hash": "10718885527886452921"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204106,
+      "hash": "10521158406583451092"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204107,
+      "hash": "1811099457454473223"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d16_g05",
+      "seed": 204108,
+      "hash": "8004233794641961231"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204101,
+      "hash": "301519017664182011"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204102,
+      "hash": "1086496515866875086"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204103,
+      "hash": "13347572090165263260"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204104,
+      "hash": "2008769431325597987"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204105,
+      "hash": "15236806066889260559"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204106,
+      "hash": "10286163166071141871"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204107,
+      "hash": "9520915991948102751"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g02",
+      "seed": 204108,
+      "hash": "15127149690618774827"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204101,
+      "hash": "13226802884801814354"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204102,
+      "hash": "10389659325604365331"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204103,
+      "hash": "5150319961198328933"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204104,
+      "hash": "13884306463851713733"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204105,
+      "hash": "16096186493865085328"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204106,
+      "hash": "7408246770873198157"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204107,
+      "hash": "2386251386401922337"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "binary_linear_d32_g05",
+      "seed": 204108,
+      "hash": "15743837190007388958"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204101,
+      "hash": "14140195951909029321"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204102,
+      "hash": "3120438849350506969"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204103,
+      "hash": "18280580956566048634"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204104,
+      "hash": "1563572180265916596"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204105,
+      "hash": "3017076548860411887"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204106,
+      "hash": "18249162255692536385"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204107,
+      "hash": "16298653643750967655"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g02",
+      "seed": 204108,
+      "hash": "6177921918838621146"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204101,
+      "hash": "5808562285154367813"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204102,
+      "hash": "1955255320112279038"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204103,
+      "hash": "11310585481882135268"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204104,
+      "hash": "3295889249545465770"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204105,
+      "hash": "11955884590985409793"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204106,
+      "hash": "9779626349866767613"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204107,
+      "hash": "10416120252327030494"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d16_g05",
+      "seed": 204108,
+      "hash": "2247047018803935813"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204101,
+      "hash": "4726999657409112363"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204102,
+      "hash": "8799756803415328632"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204103,
+      "hash": "14378573463521092004"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204104,
+      "hash": "17514796943450237158"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204105,
+      "hash": "7053677246546332490"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204106,
+      "hash": "7713031115479109480"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204107,
+      "hash": "12510216826641301881"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g02",
+      "seed": 204108,
+      "hash": "8942433323971403416"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204101,
+      "hash": "16167171750019639984"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204102,
+      "hash": "1957204235566153580"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204103,
+      "hash": "17476868585945484417"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204104,
+      "hash": "14381344350741597455"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204105,
+      "hash": "5413928974493509546"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204106,
+      "hash": "5099587669831713978"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204107,
+      "hash": "12879108284067587064"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "capacity_two_d32_g05",
+      "seed": 204108,
+      "hash": "907607390227946814"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204101,
+      "hash": "9045005620761759693"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204102,
+      "hash": "11781422139739410628"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204103,
+      "hash": "4978171011448296151"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204104,
+      "hash": "15070395455071808296"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204105,
+      "hash": "7125198323947122523"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204106,
+      "hash": "3207382866081049582"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204107,
+      "hash": "1015784388124876258"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g02",
+      "seed": 204108,
+      "hash": "2074487930187727911"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204101,
+      "hash": "8608255198825323452"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204102,
+      "hash": "5954807984645755080"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204103,
+      "hash": "5144345546533610764"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204104,
+      "hash": "6250412844004612769"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204105,
+      "hash": "13636134852483819008"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204106,
+      "hash": "2363473944001425879"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204107,
+      "hash": "6251478310500688082"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d16_g05",
+      "seed": 204108,
+      "hash": "9757749809249985978"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204101,
+      "hash": "1709176370668202065"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204102,
+      "hash": "431313171771148801"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204103,
+      "hash": "13729304438257249556"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204104,
+      "hash": "7540999125980647021"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204105,
+      "hash": "14354362249808768619"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204106,
+      "hash": "17525053449752192317"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204107,
+      "hash": "8105216119275989562"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g02",
+      "seed": 204108,
+      "hash": "6969221400386629334"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204101,
+      "hash": "1899309343782647271"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204102,
+      "hash": "12488898862610150985"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204103,
+      "hash": "11700607749631754669"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204104,
+      "hash": "14636094523626555291"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204105,
+      "hash": "12662152417895265919"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204106,
+      "hash": "10053391609337371300"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204107,
+      "hash": "9926173281993063180"
+    },
+    {
+      "suite": "new_families",
+      "fixture": "sparse_paving_d32_g05",
+      "seed": 204108,
+      "hash": "982809007897220470"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204201,
+      "hash": "5742296913084934687"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204202,
+      "hash": "6498974246877105472"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204203,
+      "hash": "13627248192143047332"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204204,
+      "hash": "6027024973612764376"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204205,
+      "hash": "10016913600593677503"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204206,
+      "hash": "12791412615395129606"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204207,
+      "hash": "7767044042025725139"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_unique_ties",
+      "seed": 204208,
+      "hash": "7729789258251232023"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204201,
+      "hash": "4099522002743221097"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204202,
+      "hash": "8802935778454331318"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204203,
+      "hash": "271757219407325831"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204204,
+      "hash": "2956791862540682671"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204205,
+      "hash": "13478945304907815781"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204206,
+      "hash": "15550091978974876931"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204207,
+      "hash": "6355815215369100371"
+    },
+    {
+      "suite": "ties",
+      "fixture": "uniform_nonunique_ties",
+      "seed": 204208,
+      "hash": "17032260426382253640"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204201,
+      "hash": "12608247985314217191"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204202,
+      "hash": "11812691650060285574"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204203,
+      "hash": "1112248297047234440"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204204,
+      "hash": "1954360163321283942"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204205,
+      "hash": "3795255824694165386"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204206,
+      "hash": "843191981733497539"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204207,
+      "hash": "1633956344112039997"
+    },
+    {
+      "suite": "ties",
+      "fixture": "partition_nonunique_ties",
+      "seed": 204208,
+      "hash": "15955120629443839230"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204201,
+      "hash": "8378639150272116487"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204202,
+      "hash": "2623623056975216557"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204203,
+      "hash": "3109341222685853853"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204204,
+      "hash": "14400302305076029827"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204205,
+      "hash": "3911624680010283186"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204206,
+      "hash": "2209821864800243545"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204207,
+      "hash": "18253118186432249995"
+    },
+    {
+      "suite": "ties",
+      "fixture": "cactus_bounded_circuits",
+      "seed": 204208,
+      "hash": "5368656708396255049"
+    }
+  ]
+}

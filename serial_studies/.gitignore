@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+code/simulator
+code/simulator_v148
+code/simulator_v149
+results/
+figures/
+checks/
+.smoke/

@@ -1,0 +1,120 @@
+{
+  "description": "Direct checks of the main parallel policy without practical modifications.\n\nThese predetermined cases test nonunique optima, zero-coefficient instances,\nlocal chain inversions, and simultaneous improving exchanges. They are not used\nfor selecting hyperparameters or estimating general finite-time performance.\n",
+  "horizon": 200000,
+  "seeds": [
+    701,
+    702,
+    703,
+    704
+  ],
+  "experiment_id": 202609195017,
+  "checkpoints": [
+    1000,
+    10000,
+    50000,
+    100000,
+    200000
+  ],
+  "cases": [
+    {
+      "id": 0,
+      "name": "nonunique_zero_coefficient_cold",
+      "d": 3,
+      "r": 2,
+      "type": 0,
+      "mu": [
+        0.2,
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "id": 1,
+      "name": "nonunique_positive_coefficient",
+      "d": 4,
+      "r": 2,
+      "type": 0,
+      "mu": [
+        0.8,
+        0.5,
+        0.5,
+        0.1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "all_equal",
+      "d": 4,
+      "r": 2,
+      "type": 0,
+      "mu": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": 3,
+      "name": "unique_tied_optimum_cold",
+      "d": 3,
+      "r": 2,
+      "type": 0,
+      "mu": [
+        0.1,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": 4,
+      "name": "simultaneous_improvements",
+      "d": 4,
+      "r": 2,
+      "type": 1,
+      "mu": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "name": "chain_inversion_cold",
+      "d": 4,
+      "r": 2,
+      "type": 1,
+      "mu": [
+        0.2,
+        0.8,
+        0.1,
+        0.7
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "parameters": {
+    "policy": "cold",
+    "p": 1,
+    "pack": 0,
+    "reuse": 0,
+    "h0": 0,
+    "K": 0,
+    "credits": 0,
+    "mix": 0,
+    "recognize": 0,
+    "c": 6
+  }
+}

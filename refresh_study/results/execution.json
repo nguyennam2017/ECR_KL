@@ -1,0 +1,26 @@
+{
+  "start_utc": "2026-09-19T12:59:32.157312+00:00",
+  "protocol_sha256": "9fae71821f4af99bf1e6fb8ab40ad3a92a2ea76ae9f74d5f4392bfab250446a5",
+  "source_hashes": {
+    "parallel/code/budget_support.hpp": "1e66f7532756d0723cd3fd13f3e8d5e3ce7f5b7f9887ab2a5481088ebad9deec",
+    "parallel/code/flag_greedy.cpp": "d3a26faa3de7dafca8d8e88d3c0121c97f810b909827811cba60bc1f8e85d537",
+    "parallel/code/oracle_check.cpp": "c7832fad769ab5d929d9b39da0e86c2c724b51b0ed505ae0b96700d93997e44a",
+    "parallel/code/packed_unit.cpp": "5650652d6247b011579256a360ab21b33957b87c9653d17ad2431e23f2cca094",
+    "parallel/code/product_engine.cpp": "b487adff88ffffbe6161949034a6367848f6947474a95a4b346c8676aec9b38a",
+    "parallel/code/product_support.hpp": "102800d79eaa12e4679b60773ecc8293933282371f6a445a3f795e145e596362",
+    "parallel/code/revision_base.hpp": "876500d654038626bc21b32601103a3c3ee6e7ae5ae7dc0fd36daad248829f09",
+    "parallel/code/simulator_core_v149.cpp": "c6c4f2fc7881f004cc652e92611ca765e2f49ff2348f88df7c1452d679541e93",
+    "parallel/code/structure_reference.cpp": "7e7512d79b469db10d595cafdf3c8237200003824f6bf2a08a7d1398b2104bb6",
+    "parallel/code/structure_support.hpp": "4a2fe71e86f35e4535e4918da1b4fae6354afbb4b59b2fa048c46d8e5e5ae26a"
+  },
+  "engine_sha256": "de2968d82ca0c5d6332bfd3c41294e39ef1f5c50e18b7415f8920d86e3346023",
+  "workers": 4,
+  "expected_runs": 512,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "complete": true,
+  "completed_runs": 512,
+  "elapsed_seconds": 571.454731862,
+  "reward_rounds": 512000000,
+  "end_utc": "2026-09-19T13:09:03.612033+00:00"
+}

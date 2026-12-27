@@ -1,0 +1,13 @@
+suite,label,trajectories,structure_identified,active_repair,active_mean_certificates,active_mean_certificates_correct,active_stored_bases_optimal
+reused_stress,previous_hybrid,64,32,0,32,23,32
+reused_stress,product_only,64,32,0,32,25,32
+reused_stress,packed_reuse,64,32,0,32,23,32
+reused_stress,product_full,64,32,0,32,26,32
+new_families,previous_hybrid,96,0,0,96,65,96
+new_families,product_only,96,0,0,96,57,96
+new_families,packed_reuse,96,0,0,96,66,96
+new_families,product_full,96,0,0,96,61,96
+ties,previous_hybrid,32,8,0,24,24,24
+ties,product_only,32,8,0,24,24,24
+ties,packed_reuse,32,8,0,24,24,24
+ties,product_full,32,8,0,24,24,24

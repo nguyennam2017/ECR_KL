@@ -1,0 +1,44 @@
+[
+  {
+    "policy": "parallel",
+    "archived_key": "new_families_binary_linear_d16_g02_s204101_product_only",
+    "fields": [
+      "regret",
+      "queries",
+      "dominance16_queries",
+      "N",
+      "S",
+      "hash"
+    ],
+    "mismatches": {},
+    "elapsed_seconds": 2.330959865000011
+  },
+  {
+    "policy": "greedy",
+    "archived_key": "new_families_binary_linear_d16_g02_s204101_matched_greedy",
+    "fields": [
+      "regret",
+      "queries",
+      "dominance16_queries",
+      "N",
+      "S",
+      "hash"
+    ],
+    "mismatches": {},
+    "elapsed_seconds": 2.9968389339999817
+  },
+  {
+    "policy": "flag",
+    "archived_key": "new_families_binary_linear_d16_g02_s204101_flag_greedy",
+    "fields": [
+      "regret",
+      "queries",
+      "dominance16_queries",
+      "N",
+      "S",
+      "hash"
+    ],
+    "mismatches": {},
+    "elapsed_seconds": 2.3430175780000013
+  }
+]

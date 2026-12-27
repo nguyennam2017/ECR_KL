@@ -1,0 +1,2138 @@
+[
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 2880,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 9599,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 68137,
+    "N": [
+      136662,
+      68138,
+      195200
+    ],
+    "S": [
+      27653,
+      13557,
+      156287
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      192550,
+      7446,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.6,
+      645.5999999999999,
+      2233.8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        300
+      ],
+      [
+        10000,
+        2880
+      ],
+      [
+        50000,
+        2880
+      ],
+      [
+        100000,
+        2880
+      ],
+      [
+        200000,
+        2880
+      ]
+    ],
+    "hash": "210679737412145098",
+    "fixture": "nonunique_zero_coefficient_cold",
+    "seed": 701,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 3085.8,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 10285,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 94924,
+    "N": [
+      110218,
+      94925,
+      194857
+    ],
+    "S": [
+      21910,
+      19005,
+      155853
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      192034,
+      7962,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.6,
+      696.5999999999999,
+      2388.6000000000004,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        300
+      ],
+      [
+        10000,
+        3000.6
+      ],
+      [
+        50000,
+        3085.8
+      ],
+      [
+        100000,
+        3085.8
+      ],
+      [
+        200000,
+        3085.8
+      ]
+    ],
+    "hash": "15515130697631944567",
+    "fixture": "nonunique_zero_coefficient_cold",
+    "seed": 702,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 3060,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 10200,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 99002,
+    "N": [
+      106098,
+      99002,
+      194900
+    ],
+    "S": [
+      21240,
+      20026,
+      156256
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      192098,
+      7898,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.6,
+      690.0,
+      2369.4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        300
+      ],
+      [
+        10000,
+        3000
+      ],
+      [
+        50000,
+        3060
+      ],
+      [
+        100000,
+        3060
+      ],
+      [
+        200000,
+        3060
+      ]
+    ],
+    "hash": "12881539128066694479",
+    "fixture": "nonunique_zero_coefficient_cold",
+    "seed": 703,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 3136.8,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 10455,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 77810,
+    "N": [
+      127417,
+      77811,
+      194772
+    ],
+    "S": [
+      25395,
+      15560,
+      155839
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      191906,
+      8090,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.6,
+      709.1999999999999,
+      2427.0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        300
+      ],
+      [
+        10000,
+        3000.6
+      ],
+      [
+        50000,
+        3136.8
+      ],
+      [
+        100000,
+        3136.8
+      ],
+      [
+        200000,
+        3136.8
+      ]
+    ],
+    "hash": "17777497697344348219",
+    "fixture": "nonunique_zero_coefficient_cold",
+    "seed": 704,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 35.6,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 90223,
+    "N": [
+      200000,
+      109777,
+      90134,
+      89
+    ],
+    "S": [
+      159975,
+      54917,
+      45128,
+      12
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.4,
+      35.2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        15.200000000000001
+      ],
+      [
+        10000,
+        23.6
+      ],
+      [
+        50000,
+        33.2
+      ],
+      [
+        100000,
+        34.4
+      ],
+      [
+        200000,
+        35.6
+      ]
+    ],
+    "hash": "9873830361141187936",
+    "fixture": "nonunique_positive_coefficient",
+    "seed": 701,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 25.200000000000003,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 97871,
+    "N": [
+      200000,
+      102129,
+      97808,
+      63
+    ],
+    "S": [
+      160172,
+      50945,
+      49220,
+      5
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.4,
+      24.800000000000004,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        9.600000000000001
+      ],
+      [
+        10000,
+        19.6
+      ],
+      [
+        50000,
+        22
+      ],
+      [
+        100000,
+        22.8
+      ],
+      [
+        200000,
+        25.200000000000003
+      ]
+    ],
+    "hash": "9883476247377453375",
+    "fixture": "nonunique_positive_coefficient",
+    "seed": 702,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 25.6,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 86889,
+    "N": [
+      200000,
+      113111,
+      86825,
+      64
+    ],
+    "S": [
+      159936,
+      56620,
+      43401,
+      5
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.4,
+      25.2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        11.600000000000001
+      ],
+      [
+        10000,
+        18.8
+      ],
+      [
+        50000,
+        22
+      ],
+      [
+        100000,
+        23.200000000000003
+      ],
+      [
+        200000,
+        25.6
+      ]
+    ],
+    "hash": "3465908073611312393",
+    "fixture": "nonunique_positive_coefficient",
+    "seed": 703,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 23.6,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 99990,
+    "N": [
+      200000,
+      100010,
+      99931,
+      59
+    ],
+    "S": [
+      160076,
+      49902,
+      50282,
+      4
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.4,
+      23.2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        10.8
+      ],
+      [
+        10000,
+        17.2
+      ],
+      [
+        50000,
+        21.6
+      ],
+      [
+        100000,
+        22.8
+      ],
+      [
+        200000,
+        23.6
+      ]
+    ],
+    "hash": "3245184807138298135",
+    "fixture": "nonunique_positive_coefficient",
+    "seed": 704,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "optimal_basis_count": 2
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 0,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 100000,
+    "N": [
+      200000,
+      100000,
+      44269,
+      55731
+    ],
+    "S": [
+      100047,
+      49941,
+      22102,
+      27941
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        0
+      ],
+      [
+        10000,
+        0
+      ],
+      [
+        50000,
+        0
+      ],
+      [
+        100000,
+        0
+      ],
+      [
+        200000,
+        0
+      ]
+    ],
+    "hash": "16707614071332085918",
+    "fixture": "all_equal",
+    "seed": 701,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 6
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 0,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 100000,
+    "N": [
+      200000,
+      100000,
+      43693,
+      56307
+    ],
+    "S": [
+      100265,
+      49713,
+      21866,
+      28241
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        0
+      ],
+      [
+        10000,
+        0
+      ],
+      [
+        50000,
+        0
+      ],
+      [
+        100000,
+        0
+      ],
+      [
+        200000,
+        0
+      ]
+    ],
+    "hash": "16826401436458051154",
+    "fixture": "all_equal",
+    "seed": 702,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 6
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 0,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 100000,
+    "N": [
+      200000,
+      100000,
+      49006,
+      50994
+    ],
+    "S": [
+      100291,
+      49985,
+      24512,
+      25526
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        0
+      ],
+      [
+        10000,
+        0
+      ],
+      [
+        50000,
+        0
+      ],
+      [
+        100000,
+        0
+      ],
+      [
+        200000,
+        0
+      ]
+    ],
+    "hash": "11375572755128127530",
+    "fixture": "all_equal",
+    "seed": 703,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 6
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 0,
+    "queries": 4,
+    "dominance16_queries": 3,
+    "builds": 1,
+    "reused_builds": 0,
+    "checked_certificates": 1,
+    "repairs_started": 0,
+    "repairs_completed": 0,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 0,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 97712,
+    "N": [
+      200000,
+      102288,
+      33512,
+      64200
+    ],
+    "S": [
+      100171,
+      51374,
+      16654,
+      32271
+    ],
+    "phase_rounds": [
+      0,
+      3,
+      199997,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      3
+    ],
+    "checkpoints": [
+      [
+        1000,
+        0
+      ],
+      [
+        10000,
+        0
+      ],
+      [
+        50000,
+        0
+      ],
+      [
+        100000,
+        0
+      ],
+      [
+        200000,
+        0
+      ]
+    ],
+    "hash": "17334261711881426616",
+    "fixture": "all_equal",
+    "seed": 704,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 6
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 5135.200000000001,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 7335,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 3664,
+    "N": [
+      7336,
+      196337,
+      196327
+    ],
+    "S": [
+      698,
+      156847,
+      157181
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      193860,
+      6136,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      2.099999999999818,
+      837.9000000000001,
+      4295.200000000001,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        700.0000000000001
+      ],
+      [
+        10000,
+        5135.200000000001
+      ],
+      [
+        50000,
+        5135.200000000001
+      ],
+      [
+        100000,
+        5135.200000000001
+      ],
+      [
+        200000,
+        5135.200000000001
+      ]
+    ],
+    "hash": "2242665051173576819",
+    "fixture": "unique_tied_optimum_cold",
+    "seed": 701,
+    "insertion_gaps": [
+      0.7000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 5202.400000000001,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 7431,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 3639,
+    "N": [
+      7432,
+      196362,
+      196206
+    ],
+    "S": [
+      747,
+      157597,
+      157055
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      193706,
+      6290,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      2.099999999999818,
+      797.3000000000001,
+      4403.000000000001,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        700.0000000000001
+      ],
+      [
+        10000,
+        5202.400000000001
+      ],
+      [
+        50000,
+        5202.400000000001
+      ],
+      [
+        100000,
+        5202.400000000001
+      ],
+      [
+        200000,
+        5202.400000000001
+      ]
+    ],
+    "hash": "7420998679306497518",
+    "fixture": "unique_tied_optimum_cold",
+    "seed": 702,
+    "insertion_gaps": [
+      0.7000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 4711.000000000001,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 6729,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 3138,
+    "N": [
+      6730,
+      196863,
+      196407
+    ],
+    "S": [
+      662,
+      157593,
+      157153
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      194142,
+      5854,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      2.099999999999818,
+      611.1000000000001,
+      4097.800000000001,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        700.0000000000001
+      ],
+      [
+        10000,
+        4711.000000000001
+      ],
+      [
+        50000,
+        4711.000000000001
+      ],
+      [
+        100000,
+        4711.000000000001
+      ],
+      [
+        200000,
+        4711.000000000001
+      ]
+    ],
+    "hash": "8544098242252128383",
+    "fixture": "unique_tied_optimum_cold",
+    "seed": 703,
+    "insertion_gaps": [
+      0.7000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 5455.800000000001,
+    "queries": 6,
+    "dominance16_queries": 3,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 7793,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 0,
+    "outside_observations": 3889,
+    "N": [
+      7794,
+      196112,
+      196094
+    ],
+    "S": [
+      826,
+      156865,
+      157030
+    ],
+    "phase_rounds": [
+      0,
+      4,
+      193482,
+      6514,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      2.099999999999818,
+      893.9000000000001,
+      4559.800000000001,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      1,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        700.0000000000001
+      ],
+      [
+        10000,
+        5455.800000000001
+      ],
+      [
+        50000,
+        5455.800000000001
+      ],
+      [
+        100000,
+        5455.800000000001
+      ],
+      [
+        200000,
+        5455.800000000001
+      ]
+    ],
+    "hash": "12670746432154042325",
+    "fixture": "unique_tied_optimum_cold",
+    "seed": 704,
+    "insertion_gaps": [
+      0.7000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 12989.200000000003,
+    "queries": 8,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 14213,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 595,
+    "outside_observations": 9874,
+    "N": [
+      9278,
+      9278,
+      190722,
+      190722
+    ],
+    "S": [
+      909,
+      1788,
+      171713,
+      152707
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      186974,
+      13020,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      4.199999999999637,
+      833.0000000000001,
+      12152.000000000004,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        701.4000000000001
+      ],
+      [
+        10000,
+        9055.800000000001
+      ],
+      [
+        50000,
+        12989.200000000003
+      ],
+      [
+        100000,
+        12989.200000000003
+      ],
+      [
+        200000,
+        12989.200000000003
+      ]
+    ],
+    "hash": "13199510006985741804",
+    "fixture": "simultaneous_improvements",
+    "seed": 701,
+    "insertion_gaps": [
+      0.8000000000000002,
+      0.6000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 13134.000000000004,
+    "queries": 8,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 14371,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 601,
+    "outside_observations": 9983,
+    "N": [
+      9381,
+      9382,
+      190619,
+      190618
+    ],
+    "S": [
+      911,
+      1826,
+      171449,
+      152521
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      186830,
+      13164,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      4.200000000001456,
+      843.4000000000001,
+      12286.400000000001,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        702.0000000000001
+      ],
+      [
+        10000,
+        9053.000000000002
+      ],
+      [
+        50000,
+        13134.000000000004
+      ],
+      [
+        100000,
+        13134.000000000004
+      ],
+      [
+        200000,
+        13134.000000000004
+      ]
+    ],
+    "hash": "14253219968234301269",
+    "fixture": "simultaneous_improvements",
+    "seed": 702,
+    "insertion_gaps": [
+      0.8000000000000002,
+      0.6000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 13925.800000000003,
+    "queries": 8,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 15240,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 643,
+    "outside_observations": 10590,
+    "N": [
+      9947,
+      9947,
+      190053,
+      190053
+    ],
+    "S": [
+      1004,
+      2061,
+      171237,
+      152060
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      186044,
+      13950,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      4.199999999999637,
+      901.6000000000001,
+      13020.000000000004,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        701.4000000000001
+      ],
+      [
+        10000,
+        9034.200000000003
+      ],
+      [
+        50000,
+        13925.800000000003
+      ],
+      [
+        100000,
+        13925.800000000003
+      ],
+      [
+        200000,
+        13925.800000000003
+      ]
+    ],
+    "hash": "11921769908101870186",
+    "fixture": "simultaneous_improvements",
+    "seed": 703,
+    "insertion_gaps": [
+      0.8000000000000002,
+      0.6000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 14296.800000000003,
+    "queries": 8,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 15648,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 663,
+    "outside_observations": 10876,
+    "N": [
+      10212,
+      10212,
+      189788,
+      189788
+    ],
+    "S": [
+      1031,
+      1997,
+      170804,
+      151949
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      185675,
+      14319,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      4.199999999999637,
+      928.2000000000002,
+      13364.400000000003,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        701.4000000000001
+      ],
+      [
+        10000,
+        9024.400000000001
+      ],
+      [
+        50000,
+        14296.800000000003
+      ],
+      [
+        100000,
+        14296.800000000003
+      ],
+      [
+        200000,
+        14296.800000000003
+      ]
+    ],
+    "hash": "7298111090297115414",
+    "fixture": "simultaneous_improvements",
+    "seed": 704,
+    "insertion_gaps": [
+      0.8000000000000002,
+      0.6000000000000001,
+      0.0,
+      0.0
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 1657.3000000000006,
+    "queries": 9,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 25611,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 67,
+    "outside_observations": 16573,
+    "N": [
+      191744,
+      191683,
+      8256,
+      8317
+    ],
+    "S": [
+      38305,
+      153381,
+      781,
+      5764
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      175697,
+      24297,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.40000000000004554,
+      37.100000000000016,
+      1619.8000000000006,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        35.40000000000001
+      ],
+      [
+        10000,
+        616.3000000000002
+      ],
+      [
+        50000,
+        1657.3000000000006
+      ],
+      [
+        100000,
+        1657.3000000000006
+      ],
+      [
+        200000,
+        1657.3000000000006
+      ]
+    ],
+    "hash": "7910149745787221500",
+    "fixture": "chain_inversion_cold",
+    "seed": 701,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.09999999999999998,
+      0.10000000000000009
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 1750.0000000000007,
+    "queries": 9,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 27042,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 80,
+    "outside_observations": 17500,
+    "N": [
+      191240,
+      191260,
+      8760,
+      8740
+    ],
+    "S": [
+      38538,
+      152938,
+      827,
+      6071
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      174353,
+      25641,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.40000000000004554,
+      40.20000000000001,
+      1709.4000000000005,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        38.30000000000001
+      ],
+      [
+        10000,
+        613.6000000000003
+      ],
+      [
+        50000,
+        1750.0000000000007
+      ],
+      [
+        100000,
+        1750.0000000000007
+      ],
+      [
+        200000,
+        1750.0000000000007
+      ]
+    ],
+    "hash": "12526520563928883307",
+    "fixture": "chain_inversion_cold",
+    "seed": 702,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.09999999999999998,
+      0.10000000000000009
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 1547.6000000000006,
+    "queries": 9,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 23901,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 53,
+    "outside_observations": 15476,
+    "N": [
+      192195,
+      192329,
+      7805,
+      7671
+    ],
+    "S": [
+      38478,
+      153823,
+      774,
+      5386
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      177317,
+      22677,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.40000000000004554,
+      35.4,
+      1511.8000000000004,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        34.6
+      ],
+      [
+        10000,
+        620.6000000000003
+      ],
+      [
+        50000,
+        1547.6000000000006
+      ],
+      [
+        100000,
+        1547.6000000000006
+      ],
+      [
+        200000,
+        1547.6000000000006
+      ]
+    ],
+    "hash": "6816898867101167354",
+    "fixture": "chain_inversion_cold",
+    "seed": 703,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.09999999999999998,
+      0.10000000000000009
+    ],
+    "optimal_basis_count": 1
+  },
+  {
+    "policy": "cold",
+    "T": 200000,
+    "regret": 1606.1000000000006,
+    "queries": 9,
+    "dominance16_queries": 5,
+    "builds": 2,
+    "reused_builds": 0,
+    "checked_certificates": 2,
+    "repairs_started": 1,
+    "repairs_completed": 1,
+    "active_repair": 0,
+    "certificate_correct": 1,
+    "basis_optimal": 1,
+    "last_query": 24980,
+    "recognized": 0,
+    "direct_rebuilds": 0,
+    "mixture_rebuilds": 0,
+    "credits_remaining": 0,
+    "multi_actions": 21,
+    "outside_observations": 16061,
+    "N": [
+      191949,
+      191990,
+      8051,
+      8010
+    ],
+    "S": [
+      38576,
+      153986,
+      782,
+      5549
+    ],
+    "phase_rounds": [
+      0,
+      6,
+      176204,
+      23790,
+      0,
+      0,
+      0,
+      0
+    ],
+    "phase_regret": [
+      0,
+      0.40000000000004554,
+      19.700000000000006,
+      1586.0000000000005,
+      0,
+      0,
+      0,
+      0
+    ],
+    "group_sizes": [
+      2,
+      2
+    ],
+    "checkpoints": [
+      [
+        1000,
+        18.400000000000002
+      ],
+      [
+        10000,
+        607.2000000000002
+      ],
+      [
+        50000,
+        1606.1000000000006
+      ],
+      [
+        100000,
+        1606.1000000000006
+      ],
+      [
+        200000,
+        1606.1000000000006
+      ]
+    ],
+    "hash": "13126423035435195622",
+    "fixture": "chain_inversion_cold",
+    "seed": 704,
+    "insertion_gaps": [
+      0.0,
+      0.0,
+      0.09999999999999998,
+      0.10000000000000009
+    ],
+    "optimal_basis_count": 1
+  }
+]

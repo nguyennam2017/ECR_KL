@@ -1,0 +1,59 @@
+{
+  "benchmark_checks": [
+    {
+      "fixture": "graphic_d16_top0_g01",
+      "subsets": 12870,
+      "bases": 2909,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "graphic_d16_top0_g05",
+      "subsets": 12870,
+      "bases": 2909,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "graphic_d16_top1_g01",
+      "subsets": 12870,
+      "bases": 2601,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "graphic_d16_top1_g05",
+      "subsets": 12870,
+      "bases": 2601,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "binary_linear_d16_top0_g01",
+      "subsets": 12870,
+      "bases": 4520,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "binary_linear_d16_top0_g05",
+      "subsets": 12870,
+      "bases": 4520,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "binary_linear_d16_top1_g01",
+      "subsets": 12870,
+      "bases": 3404,
+      "optimum_and_all_insertion_losses_agree": true
+    },
+    {
+      "fixture": "binary_linear_d16_top1_g05",
+      "subsets": 12870,
+      "bases": 3404,
+      "optimum_and_all_insertion_losses_agree": true
+    }
+  ],
+  "independent_basis_subsets": 102960,
+  "solver_trajectories": 16,
+  "solver_reward_rounds": 640000,
+  "solver_pairs_exact": 8,
+  "all_102960_oracle_answers_agree": true,
+  "solver_scope": "production safeguarded Newton versus 60-step bisection on four fixed fixtures and two policies, through both early refreshes; full snapshot equality",
+  "no_performance_samples_added": true
+}

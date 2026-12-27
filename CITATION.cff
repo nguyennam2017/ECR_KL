@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these experiment records, please cite the paper below."
+title: "ECR-KL: code and experiment records for Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
+type: software
+license: MIT
+authors:
+  - family-names: Nguyen
+    given-names: Nam
+    affiliation: "Center for AI Research, VinUniversity"
+  - family-names: Dam
+    given-names: Tuan
+    affiliation: "Hanoi University of Science and Technology"
+preferred-citation:
+  type: conference-paper
+  title: "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits"
+  authors:
+    - family-names: Nguyen
+      given-names: Nam
+    - family-names: Dam
+      given-names: Tuan
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027

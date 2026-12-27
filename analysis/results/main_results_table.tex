@@ -1,0 +1,13 @@
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Reused stress}&\multicolumn{2}{c}{Additional families}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Policy & $R$ & $Q_{16}$ & $R$ & $Q_{16}$\\
+\midrule
+Serial (practical) & $3\,423\pm273$ & $254$ & $4\,434\pm421$ & $427$ \\
+Parallel (practical) & $3\,046\pm150$ & $248$ & $3\,804\pm223$ & $420$ \\
+Parallel + packing/reuse/quota & $3\,017\pm84$ & $245$ & $3\,804\pm246$ & $406$ \\
+KL-greedy & $2\,677\pm83$ & $118\,221$ & $3\,197\pm79$ & $46\,677$ \\
+KL-greedy + structural cache & $2\,677\pm83$ & $4\,243$ & $3\,197\pm79$ & $14\,705$ \\
+\bottomrule
+\end{tabular}

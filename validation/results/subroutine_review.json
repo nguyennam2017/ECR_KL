@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "Finite checks of the explicit Appendix A routines.\n\nBuild is compared with direct exchange enumeration on all loopless labeled\nmatroids with 2 <= d <= 5 and all priorities. Interval sweeps are compared with\nan independently constructed overlap graph. These are finite implementation\nchecks, not a verification of the stochastic convergence proofs.\n",
+  "counts": {
+    "matroids": 216,
+    "build_priority_cases": 22736,
+    "canonical_partners": 48446,
+    "transversal_checks": 86086,
+    "group_maximum_checks": 68208,
+    "batch_checks": 648,
+    "refinement_graph_comparisons": 12000
+  },
+  "elapsed_seconds": 0.6500323630000366
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "family": "partition",
+    "delta": 0.2,
+    "n": 4,
+    "trigger": 28108.5,
+    "ratio": 0.5056289855,
+    "rep_u": 132150477.5,
+    "rep_p": 15542557.0,
+    "last_u": 132178586.0,
+    "last_p": 15570658.5,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      168
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  },
+  {
+    "family": "partition",
+    "delta": 0.1,
+    "n": 4,
+    "trigger": 126694.0,
+    "ratio": 0.5054111834499999,
+    "rep_u": 529086597.0,
+    "rep_p": 62240584.0,
+    "last_u": 529213291.0,
+    "last_p": 62367273.0,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      168
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  },
+  {
+    "family": "graphic",
+    "delta": 0.2,
+    "n": 4,
+    "trigger": 29749.0,
+    "ratio": 0.49326852359999995,
+    "rep_u": 138865214.0,
+    "rep_p": 32639592.0,
+    "last_u": 138894963.0,
+    "last_p": 32669309.0,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      166
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  },
+  {
+    "family": "graphic",
+    "delta": 0.1,
+    "n": 4,
+    "trigger": 127101.5,
+    "ratio": 0.5051702756500001,
+    "rep_u": 529578985.0,
+    "rep_p": 124602662.0,
+    "last_u": 529706086.5,
+    "last_p": 124729773.0,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      163
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  },
+  {
+    "family": "binary",
+    "delta": 0.2,
+    "n": 4,
+    "trigger": 29984.0,
+    "ratio": 0.49680690175,
+    "rep_u": 136986603.5,
+    "rep_p": 88619938.0,
+    "last_u": 137016587.5,
+    "last_p": 88649919.5,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      160
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  },
+  {
+    "family": "binary",
+    "delta": 0.1,
+    "n": 4,
+    "trigger": 132229.5,
+    "ratio": 0.4983063466,
+    "rep_u": 544311576.0,
+    "rep_p": 320301380.0,
+    "last_u": 544443805.5,
+    "last_p": 320433666.5,
+    "correct": 8,
+    "done": 8,
+    "builds": [
+      2
+    ],
+    "queries": [
+      160
+    ],
+    "planted": 8,
+    "repairs": [
+      1
+    ]
+  }
+]

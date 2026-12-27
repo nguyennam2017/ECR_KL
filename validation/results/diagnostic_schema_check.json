@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "edge_cases": 7,
+  "normalized_records_checked": 768,
+  "recognized_records": 160,
+  "scope": "Interpretation layer only; no reward simulation."
+}

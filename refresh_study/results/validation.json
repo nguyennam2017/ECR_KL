@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "trajectories": 512,
+  "reward_rounds": 512000000,
+  "snapshots": 3584,
+  "maximum_regret_identity_error": 4.127286956645548e-09,
+  "greedy_pairs_identical": 128,
+  "shared_prefix_pairs_identical": 128,
+  "all_refresh_runs_execute_three_refreshes": true,
+  "all_actions_feasible": true,
+  "all_16_structures_fail_common_cap_eight": true
+}

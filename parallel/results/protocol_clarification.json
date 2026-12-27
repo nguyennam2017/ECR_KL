@@ -1,0 +1,50 @@
+{
+  "scope": "Clarification of the frozen protocol phrase \"one 30k-round old graphic-fixture smoke test\": it refers to one fixture, not one policy trajectory. Several 30k-round implementations were inspected in a small development ablation before main freeze. The policy definitions were frozen after these development checks; the same h0, K, c, and credit rule from the prior round were retained. All smoke results are excluded from reported means. Greedy/flag-greedy smoke comparisons occurred later during the main execution, before outcome aggregates were read. No systematic numerical-hyperparameter search was run.",
+  "files": [
+    {
+      "file": "reference.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.328915+00:00"
+    },
+    {
+      "file": "parity.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.388914+00:00"
+    },
+    {
+      "file": "smoke_011.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.604913+00:00"
+    },
+    {
+      "file": "smoke_100.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.452914+00:00"
+    },
+    {
+      "file": "smoke_200.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.544913+00:00"
+    },
+    {
+      "file": "smoke_211.json",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.700912+00:00"
+    },
+    {
+      "file": "greedy_smoke.json",
+      "created_file_mtime_utc": "2026-09-18T16:05:10.441772+00:00"
+    },
+    {
+      "file": "flag_smoke.json",
+      "created_file_mtime_utc": "2026-09-18T16:05:42.309535+00:00"
+    },
+    {
+      "file": "smoke_spec.txt",
+      "created_file_mtime_utc": "2026-09-18T15:58:54.270435+00:00"
+    }
+  ],
+  "labels": {
+    "parity": "previous_hybrid (product=0,pack=0,reuse=0)",
+    "smoke_011": "product=0,pack=1,reuse=1",
+    "smoke_100": "product=1,pack=0,reuse=0",
+    "smoke_200": "product=2,pack=0,reuse=0",
+    "smoke_211": "product=2,pack=1,reuse=1",
+    "reference": "prior source implementation"
+  },
+  "note": "The original protocol.json is intentionally left unchanged; this clarification removes ambiguity rather than rewriting its timestamped content."
+}

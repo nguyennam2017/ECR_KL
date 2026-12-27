@@ -1,0 +1,33 @@
+group   policy  runs  seeds      regret  regret_ci      queries  queries_ci  dominance16_queries  dominance16_queries_ci  common_queries  common_queries_ci  normalized_regret  normalized_regret_ci  correct_certificates  optimal_bases  correct_thresholds  active_repairs  repairs_started  repairs_completed  interrupted_repairs
+  all parallel   128      8 6509.422479 213.112702 5.923906e+02    4.627350           410.140625                2.903694      493.765625           2.903694           2.012483              0.056574                  93.0          123.0               107.0             0.0              0.0                0.0                  0.0
+  all  refresh   128      8 4973.331717 145.449186 7.121875e+02    3.516456           474.757812                4.197278      558.382812           4.197278           1.659965              0.044367                  95.0          125.0               111.0             0.0              0.0                0.0                  0.0
+  all   greedy   128      8 4824.375586  87.787174 1.772565e+07 5182.965601         39140.140625             1679.994640    39223.765625        1679.994640           1.609509              0.032450                   NaN            NaN                 NaN             NaN              NaN                NaN                  NaN
+  all     flag   128      8 4824.375586  87.787174 2.654061e+04 1249.176432         19641.351562              963.199054    19724.976562         963.199054           1.609509              0.032450                   NaN            NaN                 NaN             NaN              NaN                NaN                  NaN
+
+PAIRED
+ group     left    right       regret  regret_ci       queries  queries_ci  dominance16_queries  dominance16_queries_ci  common_queries  common_queries_ci  normalized_regret  normalized_regret_ci  regret_percent
+  all  refresh parallel -1536.090762 275.789544  1.197969e+02    3.572657            64.617188                2.688994       64.617188           2.688994          -0.352518              0.066296      -23.597958
+  all  refresh   greedy   148.956130  85.413268 -1.772494e+07 5182.848032        -38665.382812             1678.510105   -38665.382812        1678.510105           0.050457              0.015963        3.087573
+  all parallel   greedy  1685.046892 233.554923 -1.772506e+07 5180.239941        -38730.000000             1678.828596   -38730.000000        1678.828596           0.402974              0.060813       34.927772
+  all  refresh     flag   148.956130  85.413268 -2.582842e+04 1248.312994        -19166.593750              961.646070   -19166.593750         961.646070           0.050457              0.015963        3.087573
+
+RATE
+   policy  arm_records  zero_late_fraction  total_ratio  total_ratio_ci  late_ratio  late_ratio_ci
+    flag         1536            0.000000     1.584379        0.033955    4.024956       0.312017
+  greedy         1536            0.000000     1.584379        0.033955    4.024956       0.312017
+parallel         1536            0.068359     1.927976        0.061286    4.644437       0.749827
+ refresh         1536            0.012370     1.601816        0.049099    4.213877       0.405690
+
+VALIDATION
+ {
+  "complete": true,
+  "trajectories": 512,
+  "reward_rounds": 512000000,
+  "snapshots": 3584,
+  "maximum_regret_identity_error": 4.127286956645548e-09,
+  "greedy_pairs_identical": 128,
+  "shared_prefix_pairs_identical": 128,
+  "all_refresh_runs_execute_three_refreshes": true,
+  "all_actions_feasible": true,
+  "all_16_structures_fail_common_cap_eight": true
+}

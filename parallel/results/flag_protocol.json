@@ -1,0 +1,6 @@
+{
+  "created_utc": "2026-09-18T16:05:55.024057+00:00",
+  "scope": "Additional baseline applying the new certificate verifier to exact KL-greedy.\nIt must reproduce the matched-greedy action/reward hash, not just its regret.\nThis baseline was specified during the main runs, before aggregates were read.\n",
+  "horizon": 1000000,
+  "source_hash": "d3a26faa3de7dafca8d8e88d3c0121c97f810b909827811cba60bc1f8e85d537"
+}
