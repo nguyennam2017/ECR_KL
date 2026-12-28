@@ -46,6 +46,7 @@ the paper.
 | Refresh study, replay | 512 | 5.1 × 10⁸ | 10 min, 4 workers | `make replay-refresh` |
 | Planted repair, $d \le 16$, rerun | 144 | 3.8 × 10⁹ | 21 min, 1 core | `make rerun-repair` |
 | Planted repair, $d = 32$, rerun | 48 | 1.1 × 10¹⁰ | 23 min, 1 core | `make rerun-repair-large` |
+| One serial-study policy (e.g. MAUB), rerun | 416 | 4.2 × 10⁸ | 2 min, 2 workers | `make rerun-policy POLICY=maub` |
 | Serial studies, rerun | 4048 | | hours | `make rerun-serial` |
 
 The original runs used Python 3.13.5 and GCC 14.2.0 on Linux
@@ -60,6 +61,39 @@ To regenerate the policy-comparison records themselves (this overwrites
 python policy_comparison/code/run_round.py --workers 8
 python policy_comparison/code/run_flag_baseline.py --workers 8
 ```
+
+## Rerunning one policy of the serial studies
+
+To change one policy, for example MAUB, and redo the analysis of Appendix H.3
+without rerunning every policy:
+
+```sh
+make data                              # serial-study records (69 MB), once
+# edit the policy in serial_studies/code (see below)
+make rerun-policy POLICY=maub WORKERS=4
+```
+
+`scripts/rerun_policy.sh` moves the saved runs of that policy to
+`results/<study>/original_<policy>/`, recompiles the engines from
+`serial_studies/code`, simulates only the runs of that policy (each runner
+resumes and fills in the missing records), and rebuilds the summaries and LaTeX
+tables of the held-out study (Tables 10–14), the original instances (Table 15),
+and the larger instances (Tables 16–18). The other policies keep their saved
+runs, and all policies still share the same reward streams, so paired
+comparisons remain valid. With the unmodified engines, the rebuilt tables are
+identical to the saved ones. MAUB has 416 runs of $10^6$ rounds in these three
+studies, which take about 2 minutes with 2 workers.
+
+MAUB is implemented in two engines, and both should be changed:
+
+| Engine | Studies | MAUB index |
+|---|---|---|
+| `serial_studies/code/simulator_v148.cpp` | Held-out and original instances (Tables 10–15) | line 80 (`decide_v`, `U[i] = ...`) |
+| `serial_studies/code/simulator_v149.cpp` | Larger instances (Tables 16–18) | line 81 (`decide_v`, `U[i] = ...`) |
+
+The KL-UCB solver `kl_index(s, n, f, mode, previous)` is available in both
+engines, for example `U[i] = kl_index(S[i], N[i], std::log(double(l)), mode, U[i]);`.
+The Python reference `ecrkl.MAUB` is independent of these engines.
 
 ## Reward coupling and statistics
 

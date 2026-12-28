@@ -104,6 +104,7 @@ trajectory hash.
 | `make test` | Check the numbers of the paper, the recorded source hashes, table rebuilds, and that the reference package reproduces the engines run by run | < 1 min |
 | `make checks` | Exhaustive checks on all 216 small matroids and the core-policy diagnostic | about 1 min |
 | `make data serial-tables` | Download the serial-study records and rebuild Tables 10–18 and 22–25 | a few min |
+| `make rerun-policy POLICY=maub` | Rerun one policy of the serial studies (for example a modified MAUB) and rebuild Tables 10–18 | about 2 min |
 | `make replay-policy` | Replay all 1152 policy-comparison runs and compare every field | about 15 min |
 | `make rerun-repair` | Rerun the planted-error study from its frozen protocol | about 20 min |
 

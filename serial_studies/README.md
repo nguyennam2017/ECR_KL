@@ -78,6 +78,13 @@ $h_0 = 2048$, $K = 8$ before the held-out experiments are summarized.
 Outputs go to `results/` (run records, summaries, table fragments), `figures/`,
 and `checks/`. Remove them with `bash scripts/clean_generated.sh`.
 
+## Rerun one policy
+
+To modify one policy (for example MAUB) and rebuild Tables 10–18 while keeping
+the saved runs of all other policies, run `make rerun-policy POLICY=maub` from
+the repository root. See [`../docs/reproducing.md`](../docs/reproducing.md) for
+details and for where MAUB is implemented.
+
 ## Validation
 
 ```sh

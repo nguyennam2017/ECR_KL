@@ -6,7 +6,7 @@ DATA_URL ?= https://github.com/nguyennam2017/ECR_KL/releases/download/v1.0/ECR-K
 
 .DEFAULT_GOAL := help
 .PHONY: help install install-dev example compare tables serial-tables checks smoke test ci \
-        replay-policy replay-refresh rerun-repair rerun-repair-large rerun-serial data clean
+        replay-policy replay-refresh rerun-repair rerun-repair-large rerun-policy rerun-serial data clean
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "} {printf "  \033[36m%-20s\033[0m %s\n", $$1, $$2}'
@@ -27,7 +27,9 @@ serial-tables: ## Rebuild Tables 10-18, 22-25 from the serial-study archive (run
 	cd serial_studies && \
 	for s in held_out legacy gap; do $(PYTHON) code/summarize_adaptive_revision.py --study $$s; done && \
 	$(PYTHON) code/analyze_stress_robustness.py && \
-	$(PYTHON) code/summarize_experiments.py --config configs/full_order_end_to_end.json --results results/full_order_end_to_end
+	$(PYTHON) code/summarize_experiments.py --config configs/full_order_end_to_end.json --results results/full_order_end_to_end && \
+	$(PYTHON) code/make_adaptive_figures.py && \
+	$(PYTHON) code/make_stress_figures.py
 
 data: ## Download and unpack the serial-study run records (69 MB)
 	curl -L --fail -o ECR-KL_serial_studies_results.zip $(DATA_URL)
@@ -68,6 +70,10 @@ rerun-repair: ## Rerun the planted-error study for d <= 16 (about 20 min, one co
 
 rerun-repair-large: ## Rerun the planted-error study for d = 32 (about 25 min, one core)
 	$(PYTHON) repair_study/code/run_repair_large.py
+
+rerun-policy: ## Rerun one serial-study policy, e.g. `make rerun-policy POLICY=maub` (MAUB: about 2 min with 2 workers)
+	@test -n "$(POLICY)" || (echo "Usage: make rerun-policy POLICY=<name>, e.g. POLICY=maub" && exit 1)
+	PYTHON=$(PYTHON) bash scripts/rerun_policy.sh $(POLICY) $(WORKERS)
 
 rerun-serial: ## Rerun all serial studies from scratch (hours)
 	cd serial_studies && WORKERS=$(WORKERS) bash scripts/reproduce_all.sh
